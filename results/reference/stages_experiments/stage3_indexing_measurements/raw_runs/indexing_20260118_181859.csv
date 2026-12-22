@@ -1,0 +1,2 @@
+model_name,variant,resolution,repetition,p_compute_det_only_w,inference_rate_det_only,energy_per_inf_det_only_j,p_compute_det_idx_w,inference_rate_det_idx,energy_per_inf_det_idx_j,p_compute_idx_overhead_w,energy_per_detection_idx_j,num_detections_inserted,db_size_mb,inserts_per_sec,timestamp
+yolov8s,int8,640x480,0,4.689524545772187,4.5207220483173165,1.0373397204364072,4.893096967025215,4.576098584240452,1.069272629719226,0.20357242125302832,0.04448602177280619,275,0.078125,4.576098584240452,2026-01-18T18:22:13.537357

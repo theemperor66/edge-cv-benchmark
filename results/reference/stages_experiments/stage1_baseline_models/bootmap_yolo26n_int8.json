@@ -1,0 +1,17 @@
+{
+  "model": "yolo26n_int8",
+  "subset_images": 2000,
+  "point_map_50_95": 0.4039,
+  "point_map_50": 0.5656,
+  "baseline_map_50_95": null,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.3937,
+  "ci_upper": 0.423,
+  "boot_mean": 0.4091,
+  "boot_sd": 0.0073,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-06-22T23:18:51.394411"
+}

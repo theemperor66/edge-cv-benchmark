@@ -1,0 +1,8 @@
+01:49:14 clock offset Pi-host 0.075 s
+Connected to TC66C via Bluetooth
+01:49:20 meter ble
+01:49:24 === block speedup
+01:50:30 idle done
+01:51:50 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'speedup', 'round': 0} fps 1.002 rec None  80.95 2400.0 
+01:53:22 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 9.0, 'block': 'speedup', 'round': 0} fps 1.726 rec None FLAGGED 84.8 2322.8 
+01:55:07 throughput yolov8s fp32 pypi {'attempt': 1, 'cool_wait_s': 30.0, 'block': 'speedup', 'round': 0} fps 1.712 rec None FLAGGED 84.25 2245.8 

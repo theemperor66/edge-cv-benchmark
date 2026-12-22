@@ -1,0 +1,17 @@
+{
+  "model": "yolo12s",
+  "subset_images": 2000,
+  "point_map_50_95": 0.4168,
+  "point_map_50": 0.5409,
+  "baseline_map_50_95": 0.41813527167916825,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.404,
+  "ci_upper": 0.4358,
+  "boot_mean": 0.421,
+  "boot_sd": 0.0081,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-05-17T00:57:02.649548"
+}

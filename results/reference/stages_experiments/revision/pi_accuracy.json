@@ -1,0 +1,34 @@
+{
+ "yolo26s_mmfp": {
+  "litert": "2.1.0",
+  "map_pi": 0.455983,
+  "map_off_device": 0.455983,
+  "n_pi": 213227,
+  "n_off_device": 213227,
+  "n_identical": 213227
+ },
+ "yolo12n_mmfp": {
+  "litert": "2.1.0",
+  "map_pi": 0.380769,
+  "map_off_device": 0.380769,
+  "n_pi": 240682,
+  "n_off_device": 240682,
+  "n_identical": 240682
+ },
+ "yolov8s_static": {
+  "litert": "2.1.0",
+  "map_pi": 0.439143,
+  "map_off_device": 0.439143,
+  "n_pi": 212473,
+  "n_off_device": 212473,
+  "n_identical": 212473
+ },
+ "yolo12s_mmfp": {
+  "litert": "2.1.0",
+  "map_pi": 0.461393,
+  "map_off_device": 0.461393,
+  "n_pi": 173768,
+  "n_off_device": 173768,
+  "n_identical": 173768
+ }
+}

@@ -1,0 +1,29 @@
+06:14:49 clock offset Pi-host 0.12 s
+Connected to TC66C via Bluetooth
+06:14:54 meter ble
+06:14:58 === block repeats_blas1
+06:16:03 idle done
+06:16:42 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_blas1', 'round': 0} fps 6.786 rec None  74.35 2400.0 
+06:17:43 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 12.1, 'block': 'repeats_blas1', 'round': 0} fps 2.839 rec None  77.1 2400.0 
+06:18:56 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats_blas1', 'round': 0} fps 1.013 rec None  80.95 2400.0 
+06:20:16 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats_blas1', 'round': 0} fps 2.335 rec None  76.55 2400.0 
+06:21:35 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_blas1', 'round': 0} fps 1.045 rec None  78.2 2400.0 
+06:23:15 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats_blas1', 'round': 0} fps 0.265 rec None FLAGGED 84.8 2309.0 
+06:25:13 throughput detr fp32 cf {'attempt': 1, 'cool_wait_s': 60.3, 'block': 'repeats_blas1', 'round': 0} fps 0.264 rec None FLAGGED 84.25 2306.1 
+06:27:09 throughput detr fp32 cf {'attempt': 2, 'cool_wait_s': 57.3, 'block': 'repeats_blas1', 'round': 0} fps 0.263 rec None FLAGGED 84.25 2259.2 
+06:29:03 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 48.2, 'block': 'repeats_blas1', 'round': 0} fps 0.311 rec None  81.5 2400.0 
+06:30:32 throughput yolo26n fp32 cf {'attempt': 0, 'cool_wait_s': 39.2, 'block': 'repeats_blas1', 'round': 0} fps 3.116 rec None  76.0 2400.0 
+Traceback (most recent call last):
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 206, in <module>
+    def start_mon():
+    
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 191, in b_repeats_blas1
+    for m in (M if r % 2 == 0 else M[::-1]): work("throughput", m, "fp32", 30, env="OPENBLAS_NUM_THREADS=1", block="repeats_blas1", round=r); time.sleep(8)
+                                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 106, in work
+    w = cool(); d, bad = work_once(*a, attempt=n, cool_wait_s=w, **k)
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 80, in cool
+    time.sleep(3)
+    ~~~~~~~~~~^^^
+KeyboardInterrupt
+06:30:43 SESSION_END 2447 power readings

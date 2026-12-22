@@ -1,0 +1,14 @@
+# Raspberry Pi 5 (inference + indexing). LiteRT replaces full TensorFlow.
+ai-edge-litert>=1.0
+numpy>=1.24,<2
+opencv-python>=4.8
+pycocotools>=2.0.6
+psutil>=5.9
+tqdm>=4.65
+pyyaml>=6.0
+sqlite-vec>=0.1.0
+fastembed>=0.2.0
+pyserial>=3.5     # JT-TC66C over USB serial
+bleak>=0.21.0     # JT-TC66C over Bluetooth LE
+# FP32 baselines: torch 2.7.0, ultralytics 8.3.250. With the conda-forge build of torch set OPENBLAS_NUM_THREADS=1
+# (see experiments/revision/README.md). Exact versions: results/reference/stages_experiments/pi_session_2026-12-22/pi_freeze_*.txt

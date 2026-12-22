@@ -1,0 +1,48 @@
+22 02:26:28 supervisor started; missing {'speedup': 10, 'speedup18': 20, 'indexing': 40, 'governor': 10, 'longrun': 2, 'repeats': 21}
+22 02:27:20 supervisor started; missing {'speedup': 10, 'speedup18': 20, 'indexing': 40, 'governor': 10, 'longrun': 2, 'repeats': 21}
+22 02:27:20 chain ended; missing {'speedup': 10, 'speedup18': 20, 'indexing': 40, 'governor': 10, 'longrun': 2, 'repeats': 21}
+22 02:27:21 resume 0 {'speedup': 10, 'speedup18': 20, 'indexing': 40, 'governor': 10, 'longrun': 2, 'repeats': 21}
+22 02:58:51 resume ended rc 1
+22 02:59:53 resume 1 {'speedup18': 20, 'indexing': 40, 'governor': 10, 'longrun': 2, 'repeats': 21}
+22 03:00:23 resume ended rc 1
+22 03:03:38 supervisor started; missing {'indexing': 40, 'threads': 20, 'longrun': 1, 'repeats': 21}
+22 03:03:38 chain ended; missing {'indexing': 40, 'threads': 20, 'longrun': 1, 'repeats': 21}
+22 03:03:39 resume 0 {'indexing': 40, 'threads': 20, 'longrun': 1, 'repeats': 21}
+22 03:04:09 resume ended rc 1
+22 03:05:10 resume 1 {'indexing': 40, 'threads': 20, 'longrun': 1, 'repeats': 21}
+22 03:08:23 supervisor started; missing {'indexing': 38, 'threads': 20, 'longrun': 1, 'repeats': 21}
+22 04:30:58 supervisor started; missing {'threads12': 40, 'longrun': 1, 'repeats': 21}
+22 04:30:58 running session ended; missing {'threads12': 40, 'longrun': 1, 'repeats': 21}
+22 04:30:58 resume 0 {'threads12': 40, 'longrun': 1, 'repeats': 21}
+22 05:30:42 supervisor started; missing {'longrun': 1, 'repeats': 21, 'repeats_pypi': 27}
+22 06:14:47 supervisor started; missing {'repeats_blas1': 27, 'repeats_pypi': 33, 'repeats': 17}
+22 06:14:47 running session ended; missing {'repeats_blas1': 27, 'repeats_pypi': 33, 'repeats': 17}
+22 06:14:47 resume 0 {'repeats_blas1': 27, 'repeats_pypi': 33, 'repeats': 17}
+22 06:30:56 supervisor started; missing {'repeats_blas1': 17, 'repeats_pypi': 30, 'detr_short': 9, 'repeats': 14}
+22 06:30:56 running session ended; missing {'repeats_blas1': 17, 'repeats_pypi': 30, 'detr_short': 9, 'repeats': 14}
+22 06:30:57 resume 0 {'repeats_blas1': 17, 'repeats_pypi': 30, 'detr_short': 9, 'repeats': 14}
+22 07:00:46 supervisor started; missing {'repeats_pypi': 27, 'detr_short': 9, 'repeats': 20}
+22 07:32:12 supervisor started; missing {'repeats_pypi': 3, 'detr_short': 9, 'repeats': 20, 'yolo26': 40}
+22 08:14:15 running session ended; missing {'repeats': 6, 'yolo26': 40}
+22 08:14:16 resume 0 {'repeats': 6, 'yolo26': 40}
+22 08:55:16 resume ended rc 0
+22 08:56:16 follow-up pi_sqlite_scaling.csv attempt 0
+22 08:59:15 0 performance
+1000 vector_knn_k50 1.284 ms 3.6 MiB
+1000 class_filter_limit100 0.105 ms 3.6 MiB
+10000 time_window 0.194 ms 35.6 MiB
+10000 class_filter 0.743 ms 35.6 MiB
+10000 combined 0.057 ms 35.6 MiB
+10000 vector_knn_k10 7.174 ms 35.6 MiB
+10000 vector_knn_k50 8.163 ms 35.6 MiB
+10000 class_filter_limit100 1.073 ms 35.6 MiB
+100000 time_window 1.993 ms 353.0 MiB
+100000 class_filter 15.418 ms 353.0 MiB
+100000 combined 2.717 ms 353.0 MiB
+100000 vector_knn_k10 68.709 ms 353.0 MiB
+100000 vector_knn_k50 73.807 ms 353.0 MiB
+100000 class_filter_limit100 10.081 ms 353.0 MiB
+wrote ~/pi_sqlite_scaling.csv
+
+22 08:59:36 follow-up pi_sqlite_scaling_1e6.csv attempt 0
+22 09:17:10 SUPERVISOR_DONE set by hand: supervisor stopped 09:04, last block ran via pi_followup.sh, all steps complete, Pi released

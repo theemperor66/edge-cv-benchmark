@@ -1,0 +1,19 @@
+{
+ "rows": 10000,
+ "queries_per_type": 1000,
+ "exact_matches": {
+  "time": 1000,
+  "cls": 1000,
+  "combined": 1000
+ },
+ "result_sizes_min": [
+  1,
+  96,
+  0
+ ],
+ "result_sizes_max": [
+  3418,
+  155,
+  60
+ ]
+}

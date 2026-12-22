@@ -1,0 +1,13 @@
+{
+ "yolo_nas_s_correct_channels": {
+  "pycocotools_c001_first2000": 0.4739,
+  "own_c001_first2000": 0.469645,
+  "own_c025_random42": 0.45449,
+  "published": 0.475
+ },
+ "yolo_nas_s_swapped": {
+  "pycocotools_c001_first2000": 0.4373,
+  "own_c001_first2000": 0.433933,
+  "own_c025_random42": 0.413791
+ }
+}

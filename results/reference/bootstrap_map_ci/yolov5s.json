@@ -1,0 +1,17 @@
+{
+  "model": "yolov5s",
+  "subset_images": 2000,
+  "point_map_50_95": 0.377,
+  "point_map_50": 0.5059,
+  "baseline_map_50_95": 0.37569218151846767,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.367,
+  "ci_upper": 0.3967,
+  "boot_mean": 0.382,
+  "boot_sd": 0.0077,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-05-17T01:02:02.212939"
+}

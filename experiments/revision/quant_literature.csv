@@ -1,0 +1,49 @@
+row,family,model,dataset,metric,bits,fp32,quantized,method,source,table
+weights_only,CNN,Faster R-CNN,COCO,mAP,W8,36.95,36.86,per-channel max,wu2020intquant,4
+weights_only,CNN,Mask R-CNN,COCO,mAP,W8,37.89,37.84,per-channel max,wu2020intquant,4
+weights_only,CNN,RetinaNet,COCO,mAP,W8,39.30,39.20,per-channel max,wu2020intquant,4
+dynamic,hybrid,YOLO12n,COCO,mAP,dynamic UINT8 (ONNX),40.47,40.47,ONNX Runtime,karimov2025robust,I
+dynamic,hybrid,YOLO12s,COCO,mAP,dynamic UINT8 (ONNX),47.63,47.63,ONNX Runtime,karimov2025robust,I
+minmax,CNN,YOLOv5s,COCO,mAP,W8A8,37.4,37.2,MinMax,wang2023qyolo,1
+minmax,CNN,YOLOv5m,COCO,mAP,W8A8,45.1,44.9,MinMax,wang2023qyolo,1
+minmax,CNN,YOLOv7,COCO,mAP,W8A8,50.8,50.6,MinMax,wang2023qyolo,1
+minmax,CNN,YOLOv7x,COCO,mAP,W8A8,52.5,52.3,MinMax,wang2023qyolo,1
+minmax,CNN,Faster R-CNN,COCO,mAP,W8A8,36.95,36.38,max,wu2020intquant,5
+minmax,CNN,Mask R-CNN,COCO,mAP,W8A8,37.89,37.51,max,wu2020intquant,5
+minmax,CNN,RetinaNet,COCO,mAP,W8A8,39.30,38.90,max,wu2020intquant,5
+minmax,hybrid,DETR-R50,COCO,mAP,W8A8,42.0,41.6,MinMax,fu2025qwt,5
+minmax,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,32.8,MinMax (Softmax and LayerNorm quantized),lin2022fqvit,2
+static,CNN,YOLOv5s,COCO,mAP,W8A8,37.4,37.4,Q-YOLO,wang2023qyolo,1
+static,CNN,YOLOv5s,COCO,mAP,W8A8,37.4,36.9,Percentile,wang2023qyolo,1
+static,CNN,RetinaNet,COCO,mAP,W8A8,39.30,35.34,99.9 percentile,wu2020intquant,5
+static,CNN,Faster R-CNN,COCO,mAP,W8A8,36.95,35.22,99.9 percentile,wu2020intquant,5
+static,CNN,EfficientDet-D1,COCO,mAP,W8A8,40.08,38.67,per-channel,nagel2021whitepaper,6
+static,CNN,YOLOv6-S v1.0,COCO,mAP,W8A8,42.4,35.0,PTQ (reparametrized),li2022yolov6,15
+static,CNN,YOLOv6-S v2.0,COCO,mAP,W8A8,43.4,41.3,PTQ (reparametrized),li2022yolov6,15
+static,CNN,YOLOv6-S v2.0 RepOptimizer,COCO,mAP,W8A8,43.1,42.6,PTQ,li2022yolov6,15
+static,hybrid,DETR-R50,COCO,mAP,W8A8,42.0,41.2,Liu et al.,liu2021ptqvit,2
+static,hybrid,DETR-R50,COCO,mAP,W8A8,42.0,38.6,Percentile,liu2021ptqvit,2
+static,hybrid,YOLO12n,COCO,mAP,static INT8 (TensorRT),40.47,33.25,TensorRT,karimov2025robust,I
+static,hybrid,YOLO12s,COCO,mAP,static INT8 (TensorRT),47.63,41.14,TensorRT,karimov2025robust,I
+static,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,48.2,FQ-ViT,ding2022apqvit,4
+static,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,48.1,BasePTQ,ding2022apqvit,4
+static,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,37.9,EMA,lin2022fqvit,2
+static,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,41.6,Percentile,lin2022fqvit,2
+qat,CNN,Faster R-CNN,COCO,mAP,W8A8,36.95,36.76,QAT,wu2020intquant,7
+qat,CNN,RetinaNet,COCO,mAP,W8A8,39.30,39.25,QAT,wu2020intquant,7
+qat,CNN,EfficientDet-D1,COCO,mAP,W8A8,40.08,38.97,per-channel,nagel2021whitepaper,10
+qat,CNN,YOLOv6-S v2.0 RepOptimizer,COCO,mAP,W8A8,43.1,43.3,QAT with distillation,li2022yolov6,15/17
+qat4,hybrid,DETR-R50,COCO,mAP,4-4-8,42.0,39.4,Q-DETR,xu2023qdetr,3
+qat4,hybrid,DETR-R50,COCO,mAP,4-4-8,42.0,33.3,LSQ,xu2023qdetr,3
+qat,transformer,DETR Swin-T,COCO,mAP,8/8/8,44.6,44.1,integer DETR,liu2025intdetr,2
+qat,transformer,I-LW-DETR Tiny,COCO,mAP,8/8/16,42.0,37.9,QAT,le2026lwdetr,2
+qat,transformer,I-LW-DETR Small,COCO,mAP,8/8/16,46.4,43.7,QAT,le2026lwdetr,2
+qat,transformer,I-LW-DETR Medium,COCO,mAP,8/8/16,50.8,47.1,QAT,le2026lwdetr,2
+recon,CNN,Faster R-CNN R50,COCO,mAP,W8A8,38.55,38.54,BRECQ,li2021brecq,5
+recon,CNN,RetinaNet R50,COCO,mAP,W8A8,36.82,36.73,BRECQ,li2021brecq,5
+recon,hybrid,MobileViTv2-0.5,ImageNet,top1,W8A8,70.2,69.89,Q-HyViT (Softmax/LayerNorm FP32),lee2024qhyvit,II
+recon,hybrid,MobileViTv2-1.0,ImageNet,top1,W8A8,78.1,77.63,Q-HyViT (Softmax/LayerNorm FP32),lee2024qhyvit,II
+recon,hybrid,MobileViTv2-0.5,ImageNet,top1,W8A8,70.2,39.39,PTQ4ViT,lee2024qhyvit,II
+recon,hybrid,MobileViTv2-1.0,ImageNet,top1,W8A8,78.1,51.02,PTQ4ViT,lee2024qhyvit,II
+recon,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,48.3,APQ-ViT,ding2022apqvit,4
+recon,transformer,Mask R-CNN Swin-S,COCO,mAP,W8A8,48.5,1.5,PTQ4ViT,ding2022apqvit,4

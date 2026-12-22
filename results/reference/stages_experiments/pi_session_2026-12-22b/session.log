@@ -1,0 +1,207 @@
+12:59:47 clock offset Pi-host 0.163 s
+Connected to TC66C via Bluetooth
+12:59:50 meter ble
+12:59:54 === block newint8
+13:00:59 idle done
+13:01:22 gated new_yolo12s_dyn int8 {'block': 'newint8', 'round': 0} n 34 fps 2.779 VALID 54.55 61.7 2400.0 
+13:01:44 gated new_yolo12n_static int8 {'block': 'newint8', 'round': 0} n 140 fps 11.654 VALID 57.3 65.0 2400.0 
+13:02:07 gated new_yolo26s_dyn int8 {'block': 'newint8', 'round': 0} n 49 fps 4.014 VALID 58.95 66.65 2400.0 
+13:02:28 gated new_yolo26s_static int8 {'block': 'newint8', 'round': 0} n 139 fps 11.531 VALID 61.15 69.95 2400.0 
+13:02:53 gated new_yolov8n_dyn int8 {'block': 'newint8', 'round': 0} n 107 fps 8.859 VALID 61.15 67.75 2400.0 
+13:03:21 gated new_yolo26s_fp32 int8 {'block': 'newint8', 'round': 0} n 33 fps 2.739 ['start temperature'] 63.35 74.9 2400.0 
+13:03:53 gated new_yolo26s_fp32 int8 {'block': 'newint8', 'round': 0} n 33 fps 2.738 ['start temperature'] 63.35 76.0 2400.0 
+13:04:25 gated new_yolo12s_static int8 {'block': 'newint8', 'round': 0} n 67 fps 5.579 ['start temperature'] 63.35 71.05 2400.0 
+13:05:11 clock offset Pi-host 0.186 s
+Connected to TC66C via Bluetooth
+13:05:14 meter ble
+13:05:18 === block newint8
+13:05:42 gated new_yolo12s_static int8 {'block': 'newint8', 'round': 0} n 67 fps 5.56 VALID 60.05 68.3 2400.0 
+13:06:12 gated new_yolo12s_fp32 int8 {'block': 'newint8', 'round': 0} n 25 fps 2.07 VALID 60.05 74.35 2400.0 
+13:06:39 gated new_yolov8n_fp32 int8 {'block': 'newint8', 'round': 0} n 81 fps 6.745 VALID 63.9 75.45 2400.0 
+13:07:11 gated new_yolo12n_dyn int8 {'block': 'newint8', 'round': 0} n 69 fps 5.729 VALID 63.35 69.95 2400.0 
+13:07:40 gated new_yolov8s_dyn int8 {'block': 'newint8', 'round': 0} n 51 fps 4.243 VALID 62.8 71.6 2400.0 
+13:08:07 gated new_yolov8n_static int8 {'block': 'newint8', 'round': 0} n 275 fps 22.868 VALID 63.35 72.15 2400.0 
+13:08:39 gated new_yolov8s_fp32 int8 {'block': 'newint8', 'round': 0} n 30 fps 2.429 VALID 60.05 78.75 2400.0 
+13:09:17 gated new_yolo12n_fp32 int8 {'block': 'newint8', 'round': 0} n 64 fps 5.291 VALID 63.35 74.35 2400.0 
+13:09:51 gated new_yolov8s_static int8 {'block': 'newint8', 'round': 0} n 124 fps 10.312 VALID 60.05 73.8 2400.0 
+13:10:24 gated yolov8s_ptq int8 {'block': 'newint8', 'round': 0, 'cond': 'anchor'} n 54 fps 4.428 VALID 63.9 71.05 2400.0 
+13:11:29 idle done
+13:11:51 gated new_yolov8n_fp32 int8 {'block': 'newint8', 'round': 1} n 81 fps 6.747 VALID 63.35 73.25 2400.0 
+13:12:21 gated new_yolo12s_dyn int8 {'block': 'newint8', 'round': 1} n 34 fps 2.769 VALID 62.25 69.4 2400.0 
+13:12:50 gated new_yolov8s_dyn int8 {'block': 'newint8', 'round': 1} n 51 fps 4.237 VALID 62.8 71.6 2400.0 
+13:13:17 gated new_yolo12n_static int8 {'block': 'newint8', 'round': 1} n 141 fps 11.703 VALID 62.8 69.95 2400.0 
+13:13:44 gated new_yolo26s_static int8 {'block': 'newint8', 'round': 1} n 140 fps 11.599 VALID 60.6 73.8 2400.0 
+13:14:14 gated new_yolov8n_dyn int8 {'block': 'newint8', 'round': 1} n 107 fps 8.836 VALID 62.8 69.95 2400.0 
+13:14:41 gated new_yolo12n_dyn int8 {'block': 'newint8', 'round': 1} n 69 fps 5.733 VALID 62.8 71.05 2400.0 
+13:15:12 gated new_yolo26s_dyn int8 {'block': 'newint8', 'round': 1} n 49 fps 4.022 VALID 62.25 71.6 2400.0 
+13:15:43 gated new_yolov8s_static int8 {'block': 'newint8', 'round': 1} n 124 fps 10.292 VALID 63.35 74.35 2400.0 
+13:16:16 gated new_yolov8n_static int8 {'block': 'newint8', 'round': 1} n 275 fps 22.867 VALID 61.15 72.7 2400.0 
+13:16:46 gated new_yolo12n_fp32 int8 {'block': 'newint8', 'round': 1} n 64 fps 5.286 VALID 62.8 75.45 2400.0 
+13:17:18 gated new_yolo12s_static int8 {'block': 'newint8', 'round': 1} n 67 fps 5.582 VALID 63.9 72.7 2400.0 
+13:17:52 gated new_yolo26s_fp32 int8 {'block': 'newint8', 'round': 1} n 33 fps 2.734 VALID 66.1 77.1 2400.0 
+13:18:30 gated new_yolov8s_fp32 int8 {'block': 'newint8', 'round': 1} n 30 fps 2.431 VALID 62.8 79.85 2400.0 
+13:19:09 gated new_yolo12s_fp32 int8 {'block': 'newint8', 'round': 1} n 25 fps 2.065 VALID 65.55 77.65 2400.0 
+13:19:43 gated yolov8s_ptq int8 {'block': 'newint8', 'round': 1, 'cond': 'anchor'} n 54 fps 4.425 VALID 63.35 72.15 2400.0 
+13:20:48 idle done
+13:21:13 gated new_yolo12s_dyn int8 {'block': 'newint8', 'round': 2} n 34 fps 2.783 VALID 60.6 67.75 2400.0 
+13:21:41 gated new_yolo12n_fp32 int8 {'block': 'newint8', 'round': 2} n 64 fps 5.303 VALID 62.8 73.8 2400.0 
+13:22:10 gated new_yolov8s_dyn int8 {'block': 'newint8', 'round': 2} n 51 fps 4.221 VALID 60.6 72.15 2400.0 
+13:22:41 gated new_yolo12n_static int8 {'block': 'newint8', 'round': 2} n 141 fps 11.703 VALID 63.35 69.95 2400.0 
+13:23:11 gated new_yolov8n_fp32 int8 {'block': 'newint8', 'round': 2} n 81 fps 6.744 VALID 60.05 76.55 2400.0 
+13:23:41 gated new_yolov8n_dyn int8 {'block': 'newint8', 'round': 2} n 107 fps 8.854 VALID 63.35 71.6 2400.0 
+13:24:15 gated new_yolo12n_dyn int8 {'block': 'newint8', 'round': 2} n 69 fps 5.73 VALID 63.35 71.6 2400.0 
+13:24:50 gated new_yolo12s_fp32 int8 {'block': 'newint8', 'round': 2} n 25 fps 2.069 VALID 65.55 77.1 2400.0 
+13:25:26 gated new_yolov8s_static int8 {'block': 'newint8', 'round': 2} n 124 fps 10.306 VALID 63.35 74.9 2400.0 
+13:26:04 gated new_yolov8s_fp32 int8 {'block': 'newint8', 'round': 2} n 30 fps 2.426 VALID 65.55 78.75 2400.0 
+13:26:45 gated new_yolo26s_static int8 {'block': 'newint8', 'round': 2} n 139 fps 11.561 VALID 61.15 73.25 2400.0 
+13:27:23 gated new_yolo26s_fp32 int8 {'block': 'newint8', 'round': 2} n 33 fps 2.736 VALID 63.35 78.2 2400.0 
+13:28:02 gated new_yolo12s_static int8 {'block': 'newint8', 'round': 2} n 67 fps 5.57 VALID 63.35 72.15 2400.0 
+13:28:37 gated new_yolo26s_dyn int8 {'block': 'newint8', 'round': 2} n 49 fps 4.017 VALID 62.8 71.6 2400.0 
+13:29:11 gated new_yolov8n_static int8 {'block': 'newint8', 'round': 2} n 276 fps 22.965 VALID 61.7 72.15 2400.0 
+13:29:45 gated yolov8s_ptq int8 {'block': 'newint8', 'round': 2, 'cond': 'anchor'} n 54 fps 4.432 VALID 63.35 72.15 2400.0 
+13:29:46 SESSION_END 3832 power readings
+13:30:11 clock offset Pi-host 0.113 s
+Connected to TC66C via Bluetooth
+13:30:18 meter ble
+13:30:22 === block phase1smoke
+13:30:33 gated yolo_nas_s fp32 {'block': 'phase1smoke'} n None fps None ['failed', 'no state data', 'clock < 99.5 %', 'threads'] None None None verify installed packages: onnxsim required but not found[0m
+[2026-12-22 13:30:30] WARNING - env_sanity_check.py - [31mFailed to verify installed packages: albumentations required but not found[0m
+
+Exception ignored in: <_io.TextIOWrapper name=8 encoding='UTF-8'>
+Traceback (most recent call last):
+  File "/path/to/thesis/scripts/revision/pi_session.py", line 252, in b_phase1smoke
+    for m in ("yolo_nas_s", "mobilevitv2_ssd_0.5", "mobilevitv2_ssd_1.0", "vitdet_b", "detr"): gated(m, "fp32", 3, PH1[m], attempts=1, block="phase1smoke")  # new or changed on the Pi; the others ran there last night
+BrokenPipeError: [Errno 32] Broken pipe
+13:30:49 gated mobilevitv2_ssd_0.5 fp32 {'block': 'phase1smoke'} n 16 fps 5.076 VALID 58.4 63.35 2400.0 
+13:31:07 gated mobilevitv2_ssd_1.0 fp32 {'block': 'phase1smoke'} n 8 fps 2.499 VALID 62.25 65.55 2400.0 
+13:33:50 gated vitdet_b fp32 {'block': 'phase1smoke'} n 1 fps 0.031 ['clock < 99.5 %'] 63.35 83.7 2345.6 
+13:34:42 gated detr fp32 {'block': 'phase1smoke'} n 1 fps 0.27 VALID 62.25 68.3 2400.0 
+13:34:42 SESSION_END 673 power readings
+13:34:44 clock offset Pi-host 0.103 s
+Connected to TC66C via Bluetooth
+13:34:52 meter ble
+13:34:56 === block phase1
+13:34:56 order fixed in /path/to/thesis/stages_experiments/pi_session_2026-12-22b/phase1_order.json
+13:36:01 idle done
+13:36:42 gated yolo_nas_s fp32 {'block': 'phase1', 'round': 0} n 19 fps 0.927 VALID 59.5 72.7 2400.0 
+13:37:21 gated yolov5n fp32 {'block': 'phase1', 'round': 0} n 82 fps 4.064 VALID 63.9 76.0 2400.0 
+13:38:04 gated mobilevitv2_ssd_0.5 fp32 {'block': 'phase1', 'round': 0} n 110 fps 5.47 VALID 61.15 71.6 2400.0 
+13:38:45 gated yolo12n fp32 {'block': 'phase1', 'round': 0} n 56 fps 2.772 VALID 63.35 75.45 2400.0 
+13:39:37 gated rtdetr_l fp32 {'block': 'phase1', 'round': 0} n 9 fps 0.449 VALID 61.7 79.3 2400.0 
+13:45:33 gated vitdet_b fp32 {'block': 'phase1', 'round': 0} n 1 fps 0.031 ['undervoltage/cap/throttling', 'clock < 99.5 %'] 57.3 79.3 2309.7 
+13:45:37 clock offset Pi-host 0.119 s
+Connected to TC66C via Bluetooth
+13:45:43 meter ble
+13:45:47 === block phase1
+13:45:47 order fixed in /path/to/thesis/stages_experiments/pi_session_2026-12-22b/phase1_order.json
+13:46:28 gated yolov5s fp32 {'block': 'phase1', 'round': 0} n 38 fps 1.858 VALID 61.15 78.75 2400.0 
+13:47:16 gated yolov8s fp32 {'block': 'phase1', 'round': 0} n 35 fps 1.719 VALID 63.35 79.3 2400.0 
+13:48:16 gated detr fp32 {'block': 'phase1', 'round': 0} n 6 fps 0.272 VALID 62.8 77.1 2400.0 
+13:49:08 gated yolo12s fp32 {'block': 'phase1', 'round': 0} n 26 fps 1.297 VALID 61.15 77.1 2400.0 
+13:49:56 gated mobilenetv3_ssd fp32 {'block': 'phase1', 'round': 0} n 120 fps 5.96 VALID 62.25 71.6 2400.0 
+13:50:39 gated mobilevitv2_ssd_1.0 fp32 {'block': 'phase1', 'round': 0} n 53 fps 2.648 VALID 61.15 72.7 2400.0 
+13:51:25 gated yolov8n fp32 {'block': 'phase1', 'round': 0} n 81 fps 4.027 VALID 65.0 77.65 2400.0 
+13:52:14 gated yolov8n fp32 {'block': 'phase1', 'round': 0, 'cond': 'anchor'} n 82 fps 4.053 VALID 61.7 78.2 2400.0 
+13:53:20 idle done
+13:53:57 gated yolo12s fp32 {'block': 'phase1', 'round': 1} n 27 fps 1.308 VALID 62.8 74.9 2400.0 
+13:54:41 gated mobilevitv2_ssd_1.0 fp32 {'block': 'phase1', 'round': 1} n 53 fps 2.61 VALID 61.15 73.25 2400.0 
+13:55:42 gated detr fp32 {'block': 'phase1', 'round': 1} n 6 fps 0.272 VALID 58.95 77.1 2400.0 
+13:56:42 gated yolo_nas_s fp32 {'block': 'phase1', 'round': 1} n 19 fps 0.926 VALID 62.25 76.55 2400.0 
+13:57:30 gated yolov5n fp32 {'block': 'phase1', 'round': 1} n 81 fps 4.048 VALID 63.35 78.2 2400.0 
+13:58:21 gated mobilevitv2_ssd_0.5 fp32 {'block': 'phase1', 'round': 1} n 110 fps 5.473 VALID 60.6 73.8 2400.0 
+13:59:14 gated yolov8s fp32 {'block': 'phase1', 'round': 1} n 34 fps 1.689 VALID 64.45 78.2 2400.0 
+14:00:05 gated mobilenetv3_ssd fp32 {'block': 'phase1', 'round': 1} n 119 fps 5.925 VALID 62.8 72.15 2400.0 
+14:00:51 gated yolo12n fp32 {'block': 'phase1', 'round': 1} n 56 fps 2.784 VALID 61.15 75.45 2400.0 
+14:01:42 gated yolov8n fp32 {'block': 'phase1', 'round': 1} n 81 fps 4.028 VALID 62.8 78.2 2400.0 
+14:02:38 gated yolov5s fp32 {'block': 'phase1', 'round': 1} n 37 fps 1.817 VALID 64.45 78.75 2400.0 
+14:03:43 gated rtdetr_l fp32 {'block': 'phase1', 'round': 1} n 10 fps 0.455 VALID 63.35 82.05 2395.8 
+14:06:47 gated vitdet_b fp32 {'block': 'phase1', 'round': 1} n 1 fps 0.031 ['clock < 99.5 %'] 61.7 82.6 2301.1 
+14:07:41 gated yolov8n fp32 {'block': 'phase1', 'round': 1, 'cond': 'anchor'} n 81 fps 4.037 VALID 63.35 78.75 2400.0 
+14:08:48 idle done
+14:09:31 gated rtdetr_l fp32 {'block': 'phase1', 'round': 2} n 10 fps 0.454 ['undervoltage/cap/throttling'] 61.15 79.85 2400.0 
+14:10:26 gated rtdetr_l fp32 {'block': 'phase1', 'round': 2} n 9 fps 0.447 VALID 60.6 80.95 2400.0 
+14:11:16 gated mobilevitv2_ssd_1.0 fp32 {'block': 'phase1', 'round': 2} n 54 fps 2.658 VALID 63.35 74.35 2400.0 
+14:12:21 gated detr fp32 {'block': 'phase1', 'round': 2} n 6 fps 0.273 VALID 63.35 77.1 2400.0 
+14:13:23 gated yolo_nas_s fp32 {'block': 'phase1', 'round': 2} n 19 fps 0.931 VALID 65.0 77.1 2400.0 
+14:14:16 gated yolov8n fp32 {'block': 'phase1', 'round': 2} n 81 fps 4.002 VALID 61.15 78.2 2400.0 
+14:15:14 gated yolov5s fp32 {'block': 'phase1', 'round': 2} n 36 fps 1.777 VALID 65.0 77.65 2400.0 
+14:16:06 gated yolo12n fp32 {'block': 'phase1', 'round': 2} n 56 fps 2.774 VALID 63.9 76.0 2400.0 
+14:17:00 gated mobilenetv3_ssd fp32 {'block': 'phase1', 'round': 2} n 119 fps 5.912 VALID 63.35 72.7 2400.0 
+14:17:47 gated yolov8s fp32 {'block': 'phase1', 'round': 2} n 34 fps 1.66 ['undervoltage/cap/throttling'] 65.55 79.3 2400.0 
+14:18:40 gated yolov8s fp32 {'block': 'phase1', 'round': 2} n 33 fps 1.64 ['undervoltage/cap/throttling'] 67.2 78.2 2400.0 
+14:19:47 gated yolo12s fp32 {'block': 'phase1', 'round': 2} n 26 fps 1.3 VALID 63.35 77.65 2400.0 
+14:23:02 gated vitdet_b fp32 {'block': 'phase1', 'round': 2} n 1 fps 0.031 ['undervoltage/cap/throttling', 'clock < 99.5 %'] 60.05 84.25 2342.7 
+14:24:03 gated yolov5n fp32 {'block': 'phase1', 'round': 2} n 83 fps 4.098 VALID 60.6 78.75 2400.0 
+14:25:00 gated mobilevitv2_ssd_0.5 fp32 {'block': 'phase1', 'round': 2} n 110 fps 5.468 VALID 63.35 73.25 2400.0 
+14:25:51 gated yolov8n fp32 {'block': 'phase1', 'round': 2, 'cond': 'anchor'} n 82 fps 4.059 VALID 65.55 78.75 2400.0 
+14:26:56 idle done
+14:26:57 SESSION_END 6399 power readings
+14:26:59 clock offset Pi-host 0.181 s
+Connected to TC66C via Bluetooth
+14:27:04 meter ble
+14:27:08 === block mmfp
+14:28:13 idle done
+14:28:35 gated new_yolo12n_mmfp int8 {'block': 'mmfp', 'round': 0} n 108 fps 8.928 VALID 60.6 68.3 2400.0 
+14:29:01 gated new_yolo12s_mmfp int8 {'block': 'mmfp', 'round': 0} n 51 fps 4.232 VALID 61.7 71.05 2400.0 
+14:29:30 gated new_yolo26s_mmfp int8 {'block': 'mmfp', 'round': 0} n 132 fps 10.961 VALID 63.35 72.7 2400.0 
+14:30:01 gated new_yolov8s_static int8 {'block': 'mmfp', 'round': 0} n 124 fps 10.304 VALID 62.8 74.9 2400.0 
+14:31:06 idle done
+14:31:27 gated new_yolo12n_mmfp int8 {'block': 'mmfp', 'round': 1} n 108 fps 8.919 VALID 61.15 68.3 2400.0 
+14:31:55 gated new_yolo12s_mmfp int8 {'block': 'mmfp', 'round': 1} n 51 fps 4.239 VALID 62.8 69.95 2400.0 
+14:32:22 gated new_yolov8s_static int8 {'block': 'mmfp', 'round': 1} n 124 fps 10.327 VALID 63.35 74.9 2400.0 
+14:32:55 gated new_yolo26s_mmfp int8 {'block': 'mmfp', 'round': 1} n 132 fps 10.982 VALID 60.6 73.8 2400.0 
+14:34:00 idle done
+14:34:22 gated new_yolo12n_mmfp int8 {'block': 'mmfp', 'round': 2} n 107 fps 8.915 VALID 60.6 68.3 2400.0 
+14:34:49 gated new_yolov8s_static int8 {'block': 'mmfp', 'round': 2} n 124 fps 10.295 VALID 61.15 73.25 2400.0 
+14:35:16 gated new_yolo26s_mmfp int8 {'block': 'mmfp', 'round': 2} n 132 fps 11.0 VALID 64.45 73.25 2400.0 
+14:35:53 gated new_yolo12s_mmfp int8 {'block': 'mmfp', 'round': 2} n 51 fps 4.233 VALID 62.8 71.05 2400.0 
+14:35:53 === block proto
+14:36:58 idle done
+14:37:43 proto detect 100000 0 fps 4.708 query None stored 0 wrong 0  76.0 2400.0
+14:38:36 proto sync 100000 0 fps 4.704 query None stored 521 wrong 0  78.75 2400.0
+14:39:32 proto async 100000 0 fps 4.668 query None stored 520 wrong 0  79.3 2400.0
+14:40:37 proto async+query 100000 0 fps 4.594 query 45.51480315058142 stored 517 wrong 0  78.75 2400.0
+14:42:42 proto async+query 1000000 0 fps 4.582 query 42.91089835278399 stored 517 wrong 0  79.3 2400.0
+14:43:47 idle done
+14:44:31 proto sync 100000 1 fps 4.669 query None stored 520 wrong 0  76.0 2400.0
+14:45:28 proto async 100000 1 fps 4.673 query None stored 520 wrong 0  78.2 2400.0
+14:46:28 proto async+query 100000 1 fps 4.583 query 40.690162099417634 stored 517 wrong 0  79.3 2400.0
+14:47:29 proto detect 100000 1 fps 4.7 query None stored 0 wrong 0  78.75 2400.0
+14:48:34 idle done
+14:49:19 proto async 100000 2 fps 4.684 query None stored 521 wrong 0  75.45 2400.0
+14:50:09 proto async+query 100000 2 fps 4.621 query 28.511006500048094 stored 519 wrong 0  78.2 2400.0
+14:51:05 proto detect 100000 2 fps 4.677 query None stored 0 wrong 0  79.3 2400.0
+14:52:08 proto sync 100000 2 fps 4.672 query None stored 520 wrong 0  78.75 2400.0
+14:52:09 SESSION_END 3945 power readings
+14:58:51 clock offset Pi-host 0.135 s
+Connected to TC66C via Bluetooth
+14:58:58 meter ble
+14:59:03 === block y26
+15:00:08 idle done
+15:00:39 gated yolo26n fp32 {'block': 'y26', 'round': 0} n 77 fps 3.81 VALID 55.65 65.55 2400.0 
+15:01:15 gated yolo26s fp32 {'block': 'y26', 'round': 0} n 34 fps 1.683 VALID 60.6 72.15 2400.0 
+15:02:20 idle done
+15:02:57 gated yolo26s fp32 {'block': 'y26', 'round': 1} n 34 fps 1.652 VALID 58.4 70.5 2400.0 
+15:03:31 gated yolo26n fp32 {'block': 'y26', 'round': 1} n 77 fps 3.819 VALID 59.5 72.15 2400.0 
+15:04:36 idle done
+15:05:07 gated yolo26n fp32 {'block': 'y26', 'round': 2} n 77 fps 3.841 VALID 56.2 69.4 2400.0 
+15:05:46 gated yolo26s fp32 {'block': 'y26', 'round': 2} n 33 fps 1.625 VALID 58.4 72.7 2400.0 
+15:05:48 SESSION_END 1070 power readings
+15:08:13 clock offset Pi-host 0.132 s
+Connected to TC66C via Bluetooth
+15:08:16 meter ble
+15:08:20 === block y26v
+15:09:17 idle done
+15:09:49 gated yolo26n fp32 {'block': 'y26v', 'round': 0} n 77 fps 3.826 VALID 59.5 68.85 2400.0 
+15:10:28 gated yolo26s fp32 {'block': 'y26v', 'round': 0} n 34 fps 1.66 VALID 61.15 74.35 2400.0 
+15:11:08 gated yolov8n fp32 {'block': 'y26v', 'round': 0} n 82 fps 4.062 VALID 62.8 76.0 2400.0 
+15:12:03 idle done
+15:12:39 gated yolo26s fp32 {'block': 'y26v', 'round': 1} n 34 fps 1.671 VALID 60.6 73.25 2400.0 
+15:13:16 gated yolov8n fp32 {'block': 'y26v', 'round': 1} n 82 fps 4.081 VALID 63.35 75.45 2400.0 
+15:13:59 gated yolo26n fp32 {'block': 'y26v', 'round': 1} n 78 fps 3.857 VALID 59.5 73.8 2400.0 
+15:14:54 idle done
+15:15:26 gated yolov8n fp32 {'block': 'y26v', 'round': 2} n 82 fps 4.061 VALID 61.7 72.7 2400.0 
+15:16:03 gated yolo26n fp32 {'block': 'y26v', 'round': 2} n 77 fps 3.83 VALID 62.8 73.25 2400.0 
+15:16:44 gated yolo26s fp32 {'block': 'y26v', 'round': 2} n 33 fps 1.646 ['undervoltage/cap/throttling'] 63.35 75.45 2400.0 
+15:17:32 gated yolo26s fp32 {'block': 'y26v', 'round': 2} n 33 fps 1.636 VALID 61.7 74.9 2400.0 
+15:17:33 SESSION_END 1462 power readings

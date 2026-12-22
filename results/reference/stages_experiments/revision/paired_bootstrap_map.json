@@ -1,0 +1,439 @@
+{
+  "generated": "2026-12-22T09:19:00.413254",
+  "script": "scripts/revision/paired_bootstrap_map.py",
+  "subset": "COCO val2017 first-2000 (annotation order)",
+  "n_boot": 1000,
+  "seed": 42,
+  "ci": "percentile 2.5/97.5",
+  "arms": {
+    "yolov8s_fp32_onnx": {
+      "desc": "YOLOv8s FP32 (ONNX), decode identical to INT8 arms (letterbox, conf 0.001, NMS-IoU 0.6)",
+      "point": 0.4457,
+      "ci": [
+        0.4344,
+        0.4632
+      ],
+      "boot_mean": 0.4499,
+      "boot_sd": 0.0075,
+      "boot_mean_minus_point": 0.0043,
+      "reference": null,
+      "abs_diff_to_reference": null,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 209994,
+      "infer_secs": 189.9
+    },
+    "yolov8s_ptq_int8": {
+      "desc": "YOLOv8s INT8 PTQ (TFLite, float I/O)",
+      "point": 0.4448,
+      "ci": [
+        0.4341,
+        0.4628
+      ],
+      "boot_mean": 0.4492,
+      "boot_sd": 0.0075,
+      "boot_mean_minus_point": 0.0044,
+      "reference": 0.4448,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.4341,
+        0.4628
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 212730,
+      "infer_secs": 162.2
+    },
+    "yolov8s_qat_int8": {
+      "desc": "YOLOv8s INT8 QAT Route B (TFLite, float I/O)",
+      "point": 0.4156,
+      "ci": [
+        0.4044,
+        0.4332
+      ],
+      "boot_mean": 0.4203,
+      "boot_sd": 0.0074,
+      "boot_mean_minus_point": 0.0047,
+      "reference": 0.4156,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.4044,
+        0.4332
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 164686,
+      "infer_secs": 157.8
+    },
+    "yolo26n_int8": {
+      "desc": "YOLO26n INT8 PTQ (TFLite, float I/O)",
+      "point": 0.4039,
+      "ci": [
+        0.3937,
+        0.423
+      ],
+      "boot_mean": 0.4091,
+      "boot_sd": 0.0073,
+      "boot_mean_minus_point": 0.0052,
+      "reference": 0.4039,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.3937,
+        0.423
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 234515,
+      "infer_secs": 134.0
+    },
+    "yolo26s_int8": {
+      "desc": "YOLO26s INT8 PTQ (TFLite, float I/O)",
+      "point": 0.4801,
+      "ci": [
+        0.469,
+        0.4983
+      ],
+      "boot_mean": 0.4844,
+      "boot_sd": 0.0076,
+      "boot_mean_minus_point": 0.0042,
+      "reference": 0.4801,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.469,
+        0.4983
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 198037,
+      "infer_secs": 147.1
+    },
+    "yolo26n_fp32_c001": {
+      "desc": "YOLO26n FP32 (Ultralytics, conf 0.001) = thesis FP32 reference",
+      "point": 0.4039,
+      "ci": [
+        0.3931,
+        0.4229
+      ],
+      "boot_mean": 0.409,
+      "boot_sd": 0.0075,
+      "boot_mean_minus_point": 0.0051,
+      "reference": 0.4039,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 291231,
+      "infer_secs": 182.7
+    },
+    "yolo26s_fp32_c001": {
+      "desc": "YOLO26s FP32 (Ultralytics, conf 0.001) = thesis FP32 reference",
+      "point": 0.4817,
+      "ci": [
+        0.4702,
+        0.4995
+      ],
+      "boot_mean": 0.4861,
+      "boot_sd": 0.0077,
+      "boot_mean_minus_point": 0.0045,
+      "reference": 0.4817,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 254748,
+      "infer_secs": 201.6
+    },
+    "yolov8s_fp32_litert": {
+      "desc": "YOLOv8s FP32 (LiteRT, Pi session 22 Dec), decode identical to INT8 arms",
+      "point": 0.4457,
+      "ci": [
+        0.4344,
+        0.4632
+      ],
+      "boot_mean": 0.4499,
+      "boot_sd": 0.0075,
+      "boot_mean_minus_point": 0.0043,
+      "reference": null,
+      "abs_diff_to_reference": null,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 209991,
+      "infer_secs": 336.8
+    },
+    "yolo26n_fp32_litert": {
+      "desc": "YOLO26n FP32 (LiteRT, 84x8400 head as in the INT8 file), decode identical to INT8 arms",
+      "point": 0.4066,
+      "ci": [
+        0.3956,
+        0.4252
+      ],
+      "boot_mean": 0.4116,
+      "boot_sd": 0.0076,
+      "boot_mean_minus_point": 0.005,
+      "reference": null,
+      "abs_diff_to_reference": null,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 227922,
+      "infer_secs": 217.8
+    },
+    "yolo26s_fp32_litert": {
+      "desc": "YOLO26s FP32 (LiteRT, 84x8400 head as in the INT8 file), decode identical to INT8 arms",
+      "point": 0.4822,
+      "ci": [
+        0.4708,
+        0.4997
+      ],
+      "boot_mean": 0.4865,
+      "boot_sd": 0.0076,
+      "boot_mean_minus_point": 0.0043,
+      "reference": null,
+      "abs_diff_to_reference": null,
+      "stored_ci": null,
+      "marginal_ci_matches_stored": null,
+      "n_pred": 191823,
+      "infer_secs": 304.1
+    },
+    "yolov8n": {
+      "desc": "YOLOv8n FP32 Stage 1 (conf 0.25)",
+      "point": 0.3166,
+      "ci": [
+        0.3081,
+        0.3352
+      ],
+      "boot_mean": 0.3209,
+      "boot_sd": 0.0069,
+      "boot_mean_minus_point": 0.0043,
+      "reference": 0.3166,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.3081,
+        0.3352
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 9886,
+      "infer_secs": 49.3
+    },
+    "yolov8s": {
+      "desc": "YOLOv8s FP32 Stage 1 (conf 0.25)",
+      "point": 0.3986,
+      "ci": [
+        0.3867,
+        0.4168
+      ],
+      "boot_mean": 0.4026,
+      "boot_sd": 0.0076,
+      "boot_mean_minus_point": 0.004,
+      "reference": 0.3986,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.3867,
+        0.4168
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 12064,
+      "infer_secs": 86.6
+    },
+    "yolo12n": {
+      "desc": "YOLO12n FP32 Stage 1 (conf 0.25)",
+      "point": 0.3491,
+      "ci": [
+        0.3374,
+        0.3661
+      ],
+      "boot_mean": 0.3527,
+      "boot_sd": 0.0077,
+      "boot_mean_minus_point": 0.0035,
+      "reference": 0.3491,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.3374,
+        0.3661
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 9518,
+      "infer_secs": 210.3
+    },
+    "yolo12s": {
+      "desc": "YOLO12s FP32 Stage 1 (conf 0.25)",
+      "point": 0.4168,
+      "ci": [
+        0.404,
+        0.4358
+      ],
+      "boot_mean": 0.421,
+      "boot_sd": 0.0081,
+      "boot_mean_minus_point": 0.0043,
+      "reference": 0.4168,
+      "abs_diff_to_reference": 0.0,
+      "stored_ci": [
+        0.404,
+        0.4358
+      ],
+      "marginal_ci_matches_stored": true,
+      "n_pred": 11046,
+      "infer_secs": 358.2
+    }
+  },
+  "pairs": [
+    {
+      "label": "YOLOv8s FP32 - INT8-PTQ (identical decode)",
+      "a": "yolov8s_fp32_onnx",
+      "b": "yolov8s_ptq_int8",
+      "delta_point": 0.0009,
+      "ci": [
+        -0.0006,
+        0.002
+      ],
+      "boot_mean": 0.0007,
+      "boot_sd": 0.0006,
+      "share_delta_le_0": 0.127,
+      "ci_excludes_0": false,
+      "corr_ab": 0.996
+    },
+    {
+      "label": "YOLOv8s PTQ - QAT",
+      "a": "yolov8s_ptq_int8",
+      "b": "yolov8s_qat_int8",
+      "delta_point": 0.0292,
+      "ci": [
+        0.0249,
+        0.0333
+      ],
+      "boot_mean": 0.0289,
+      "boot_sd": 0.0021,
+      "share_delta_le_0": 0.0,
+      "ci_excludes_0": true,
+      "corr_ab": 0.96
+    },
+    {
+      "label": "YOLOv8s FP32 - INT8-QAT (identical decode)",
+      "a": "yolov8s_fp32_onnx",
+      "b": "yolov8s_qat_int8",
+      "delta_point": 0.03,
+      "ci": [
+        0.0255,
+        0.0341
+      ],
+      "boot_mean": 0.0296,
+      "boot_sd": 0.0021,
+      "share_delta_le_0": 0.0,
+      "ci_excludes_0": true,
+      "corr_ab": 0.959
+    },
+    {
+      "label": "YOLO26s-PTQ - YOLOv8s-PTQ",
+      "a": "yolo26s_int8",
+      "b": "yolov8s_ptq_int8",
+      "delta_point": 0.0353,
+      "ci": [
+        0.029,
+        0.042
+      ],
+      "boot_mean": 0.0352,
+      "boot_sd": 0.0034,
+      "share_delta_le_0": 0.0,
+      "ci_excludes_0": true,
+      "corr_ab": 0.897
+    },
+    {
+      "label": "YOLO26n FP32 - INT8-PTQ",
+      "a": "yolo26n_fp32_c001",
+      "b": "yolo26n_int8",
+      "delta_point": 0.0001,
+      "ci": [
+        -0.0045,
+        0.0071
+      ],
+      "boot_mean": -0.0,
+      "boot_sd": 0.0028,
+      "share_delta_le_0": 0.589,
+      "ci_excludes_0": false,
+      "corr_ab": 0.928
+    },
+    {
+      "label": "YOLO26s FP32 - INT8-PTQ",
+      "a": "yolo26s_fp32_c001",
+      "b": "yolo26s_int8",
+      "delta_point": 0.0015,
+      "ci": [
+        -0.0015,
+        0.0051
+      ],
+      "boot_mean": 0.0017,
+      "boot_sd": 0.0017,
+      "share_delta_le_0": 0.155,
+      "ci_excludes_0": false,
+      "corr_ab": 0.974
+    },
+    {
+      "label": "YOLOv8s FP32-LiteRT - INT8-PTQ",
+      "a": "yolov8s_fp32_litert",
+      "b": "yolov8s_ptq_int8",
+      "delta_point": 0.0009,
+      "ci": [
+        -0.0006,
+        0.002
+      ],
+      "boot_mean": 0.0007,
+      "boot_sd": 0.0006,
+      "share_delta_le_0": 0.127,
+      "ci_excludes_0": false,
+      "corr_ab": 0.996
+    },
+    {
+      "label": "YOLO26n FP32-LiteRT - INT8-PTQ",
+      "a": "yolo26n_fp32_litert",
+      "b": "yolo26n_int8",
+      "delta_point": 0.0027,
+      "ci": [
+        -0.0006,
+        0.0102
+      ],
+      "boot_mean": 0.0025,
+      "boot_sd": 0.0027,
+      "share_delta_le_0": 0.076,
+      "ci_excludes_0": false,
+      "corr_ab": 0.937
+    },
+    {
+      "label": "YOLO26s FP32-LiteRT - INT8-PTQ",
+      "a": "yolo26s_fp32_litert",
+      "b": "yolo26s_int8",
+      "delta_point": 0.0021,
+      "ci": [
+        0.0002,
+        0.0039
+      ],
+      "boot_mean": 0.0021,
+      "boot_sd": 0.0009,
+      "share_delta_le_0": 0.013,
+      "ci_excludes_0": true,
+      "corr_ab": 0.992
+    },
+    {
+      "label": "YOLO12n - YOLOv8n (Stage 1)",
+      "a": "yolo12n",
+      "b": "yolov8n",
+      "delta_point": 0.0325,
+      "ci": [
+        0.0202,
+        0.0443
+      ],
+      "boot_mean": 0.0318,
+      "boot_sd": 0.0065,
+      "share_delta_le_0": 0.0,
+      "ci_excludes_0": true,
+      "corr_ab": 0.609
+    },
+    {
+      "label": "YOLO12s - YOLOv8s (Stage 1)",
+      "a": "yolo12s",
+      "b": "yolov8s",
+      "delta_point": 0.0182,
+      "ci": [
+        0.0118,
+        0.0257
+      ],
+      "boot_mean": 0.0185,
+      "boot_sd": 0.0036,
+      "share_delta_le_0": 0.0,
+      "ci_excludes_0": true,
+      "corr_ab": 0.897
+    }
+  ]
+}

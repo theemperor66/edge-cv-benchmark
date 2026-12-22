@@ -1,0 +1,90 @@
+06:30:59 clock offset Pi-host 0.121 s
+Connected to TC66C via Bluetooth
+06:31:08 meter ble
+06:31:12 === block repeats_blas1
+06:32:52 throughput yolo26s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_blas1', 'round': 0} fps 1.39 rec None  74.9 2400.0 
+06:34:05 idle done
+06:34:48 throughput yolo26s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_blas1', 'round': 1} fps 1.392 rec None  75.45 2400.0 
+06:35:58 throughput yolo26n fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'repeats_blas1', 'round': 1} fps 3.13 rec None  74.9 2400.0 
+06:37:25 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 18.4, 'block': 'repeats_blas1', 'round': 1} fps 0.31 rec None  80.4 2400.0 
+06:38:55 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats_blas1', 'round': 1} fps 1.046 rec None  78.2 2400.0 
+06:40:12 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_blas1', 'round': 1} fps 2.333 rec None  76.55 2400.0 
+06:41:33 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_blas1', 'round': 1} fps 1.009 rec None  79.85 2400.0 
+06:42:54 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 33.2, 'block': 'repeats_blas1', 'round': 1} fps 2.848 rec None  77.1 2400.0 
+06:44:15 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 33.2, 'block': 'repeats_blas1', 'round': 1} fps 6.619 rec None  78.2 2400.0 
+06:45:28 idle done
+06:46:09 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_blas1', 'round': 2} fps 6.708 rec None  76.0 2400.0 
+06:47:15 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'repeats_blas1', 'round': 2} fps 2.85 rec None  76.55 2400.0 
+06:48:33 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_blas1', 'round': 2} fps 1.007 rec None  80.4 2400.0 
+06:49:56 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 33.2, 'block': 'repeats_blas1', 'round': 2} fps 2.331 rec None  76.0 2400.0 
+06:51:16 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_blas1', 'round': 2} fps 1.044 rec None  77.1 2400.0 
+06:52:52 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats_blas1', 'round': 2} fps 0.311 rec None  81.5 2400.0 
+06:54:18 throughput yolo26n fp32 cf {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats_blas1', 'round': 2} fps 3.147 rec None  75.45 2400.0 
+06:55:34 throughput yolo26s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_blas1', 'round': 2} fps 1.393 rec None  78.75 2400.0 
+06:55:42 === block repeats_pypi
+06:56:48 idle done
+06:57:29 throughput mobilenetv3_ssd fp32 pypi {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_pypi', 'round': 0} fps 5.896 rec None  68.85 2400.0 
+06:58:22 throughput yolov5n fp32 pypi {'attempt': 0, 'cool_wait_s': 6.0, 'block': 'repeats_pypi', 'round': 0} fps 4.126 rec None  74.9 2400.0 
+06:59:33 throughput yolov5s fp32 pypi {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats_pypi', 'round': 0} fps 1.891 rec None  78.75 2400.0 
+07:00:49 throughput yolov8n fp32 pypi {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_pypi', 'round': 0} fps 4.085 rec None  75.45 2400.0 
+07:02:06 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_pypi', 'round': 0} fps 1.759 rec None  79.3 2400.0 
+07:03:24 throughput yolo12n fp32 pypi {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats_pypi', 'round': 0} fps 2.794 rec None  73.25 2400.0 
+07:04:39 throughput yolo12s fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 0} fps 1.322 rec None  75.45 2400.0 
+07:06:03 throughput rtdetr_l fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 0} fps 0.459 rec None  82.05 2400.0 
+07:07:28 throughput yolo26n fp32 pypi {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats_pypi', 'round': 0} fps 3.814 rec None  72.7 2400.0 
+07:08:42 throughput yolo26s fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 0} fps 1.69 rec None  76.0 2400.0 
+07:09:55 idle done
+07:10:37 throughput yolo26s fp32 pypi {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_pypi', 'round': 1} fps 1.682 rec None  73.8 2400.0 
+07:11:47 throughput yolo26n fp32 pypi {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats_pypi', 'round': 1} fps 3.838 rec None  72.15 2400.0 
+07:13:05 throughput rtdetr_l fp32 pypi {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'repeats_pypi', 'round': 1} fps 0.462 rec None  81.5 2400.0 
+07:14:36 throughput yolo12s fp32 pypi {'attempt': 0, 'cool_wait_s': 39.2, 'block': 'repeats_pypi', 'round': 1} fps 1.32 rec None  75.45 2400.0 
+07:15:53 throughput yolo12n fp32 pypi {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_pypi', 'round': 1} fps 2.79 rec None  72.7 2400.0 
+07:17:02 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'repeats_pypi', 'round': 1} fps 1.759 rec None  79.85 2400.0 
+07:18:23 throughput yolov8n fp32 pypi {'attempt': 0, 'cool_wait_s': 33.2, 'block': 'repeats_pypi', 'round': 1} fps 4.084 rec None  76.55 2400.0 
+07:19:43 throughput yolov5s fp32 pypi {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats_pypi', 'round': 1} fps 1.884 rec None  78.2 2400.0 
+07:21:01 throughput yolov5n fp32 pypi {'attempt': 0, 'cool_wait_s': 30.2, 'block': 'repeats_pypi', 'round': 1} fps 4.135 rec None  75.45 2400.0 
+07:22:14 throughput mobilenetv3_ssd fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 1} fps 5.897 rec None  69.95 2400.0 
+07:23:27 idle done
+07:24:08 throughput mobilenetv3_ssd fp32 pypi {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats_pypi', 'round': 2} fps 5.877 rec None  67.75 2400.0 
+07:25:02 throughput yolov5n fp32 pypi {'attempt': 0, 'cool_wait_s': 6.0, 'block': 'repeats_pypi', 'round': 2} fps 4.116 rec None  74.9 2400.0 
+07:26:12 throughput yolov5s fp32 pypi {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats_pypi', 'round': 2} fps 1.894 rec None  77.65 2400.0 
+07:27:28 throughput yolov8n fp32 pypi {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_pypi', 'round': 2} fps 4.077 rec None  75.45 2400.0 
+07:28:46 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats_pypi', 'round': 2} fps 1.764 rec None  79.85 2400.0 
+07:30:06 throughput yolo12n fp32 pypi {'attempt': 0, 'cool_wait_s': 30.2, 'block': 'repeats_pypi', 'round': 2} fps 2.774 rec None  73.8 2400.0 
+07:31:19 throughput yolo12s fp32 pypi {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats_pypi', 'round': 2} fps 1.323 rec None  76.0 2400.0 
+07:32:44 throughput rtdetr_l fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 2} fps 0.459 rec None  81.5 2400.0 
+07:34:08 throughput yolo26n fp32 pypi {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats_pypi', 'round': 2} fps 3.812 rec None  73.25 2400.0 
+07:35:22 throughput yolo26s fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats_pypi', 'round': 2} fps 1.691 rec None  76.0 2400.0 
+07:35:30 === block detr_short
+07:36:35 idle done
+07:37:12 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'detr_short', 'cond': 'default', 'round': 0} fps 0.146 rec None  72.15 2400.0 
+07:38:04 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 12.1, 'block': 'detr_short', 'cond': 'blas1', 'round': 0} fps 0.268 rec None  78.75 2400.0 
+07:39:07 throughput detr fp32 pypi {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'detr_short', 'cond': 'pypi', 'round': 0} fps 0.27 rec None  72.7 2400.0 
+07:40:20 idle done
+07:40:52 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'detr_short', 'cond': 'blas1', 'round': 1} fps 0.269 rec None  77.1 2400.0 
+07:41:48 throughput detr fp32 pypi {'attempt': 0, 'cool_wait_s': 15.1, 'block': 'detr_short', 'cond': 'pypi', 'round': 1} fps 0.268 rec None  72.7 2400.0 
+07:42:46 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 15.1, 'block': 'detr_short', 'cond': 'default', 'round': 1} fps 0.126 rec None  73.25 2400.0 
+07:43:59 idle done
+07:44:31 throughput detr fp32 pypi {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'detr_short', 'cond': 'pypi', 'round': 2} fps 0.269 rec None  70.5 2400.0 
+07:45:24 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 9.1, 'block': 'detr_short', 'cond': 'default', 'round': 2} fps 0.152 rec None  74.35 2400.0 
+07:46:16 throughput detr fp32 cf {'attempt': 0, 'cool_wait_s': 12.1, 'block': 'detr_short', 'cond': 'blas1', 'round': 2} fps 0.272 rec None  79.3 2400.0 
+07:46:24 === block repeats
+07:48:14 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats', 'round': 0} fps 1.969 rec None  66.1 2400.0 
+07:49:17 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 3.0, 'block': 'repeats', 'round': 1} fps 2.009 rec None  68.85 2400.0 
+07:50:45 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats', 'round': 1} fps 1.011 rec None  80.95 2400.0 
+07:52:21 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats', 'round': 1} fps 2.851 rec None  79.85 2400.0 
+07:53:52 throughput yolov5s fp32 cf {'attempt': 0, 'cool_wait_s': 30.2, 'block': 'repeats', 'round': 1} fps 1.141 rec None FLAGGED 82.6 2398.3 
+07:55:31 throughput yolov5s fp32 cf {'attempt': 1, 'cool_wait_s': 45.2, 'block': 'repeats', 'round': 1} fps 1.138 rec None  81.5 2399.2 
+07:57:13 throughput yolov5n fp32 cf {'attempt': 0, 'cool_wait_s': 42.2, 'block': 'repeats', 'round': 1} fps 3.085 rec None  79.85 2400.0 
+07:58:26 idle done
+07:59:17 throughput yolov5n fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats', 'round': 2} fps 3.093 rec None  78.2 2400.0 
+08:00:49 throughput yolov5s fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats', 'round': 2} fps 1.138 rec None  81.5 2399.2 
+08:02:25 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats', 'round': 2} fps 2.845 rec None  78.75 2400.0 
+08:04:04 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 36.2, 'block': 'repeats', 'round': 2} fps 1.012 rec None FLAGGED 82.05 2395.3 
+08:05:47 throughput yolov8s fp32 cf {'attempt': 1, 'cool_wait_s': 48.2, 'block': 'repeats', 'round': 2} fps 1.007 rec None FLAGGED 82.05 2396.0 
+08:07:28 throughput yolov8s fp32 cf {'attempt': 2, 'cool_wait_s': 45.2, 'block': 'repeats', 'round': 2} fps 1.009 rec None FLAGGED 83.15 2392.0 
+08:09:23 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 48.3, 'block': 'repeats', 'round': 2} fps 0.561 rec None  69.4 2400.0 
+08:10:53 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats', 'round': 2} fps 0.472 rec None  72.15 2400.0 
+08:12:35 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'repeats', 'round': 2} fps 0.213 rec None  77.1 2400.0 
+08:14:07 throughput mobilenetv3_ssd fp32 cf {'attempt': 0, 'cool_wait_s': 30.2, 'block': 'repeats', 'round': 2} fps 1.98 rec None  68.85 2400.0 
+08:14:15 SESSION_END 15812 power readings

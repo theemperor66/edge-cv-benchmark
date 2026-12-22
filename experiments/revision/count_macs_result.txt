@@ -1,0 +1,9 @@
+yolov5s GMACs 12.00 params 9.15 M
+yolov8n GMACs 4.37 params 3.16 M
+yolov8s GMACs 14.30 params 11.17 M
+rtdetr-l GMACs 53.83 params 32.97 M
+mobilenetv3_ssd@320 GMACs 0.58 params 3.44 M
+detr-r50@800 GMACs 58.74 params 41.50 M (conv+linear only)
+yolo_nas_s as built: GMACs 16.94 params 19.05 M
+yolo_nas_s fused/deploy: GMACs 15.90 params 12.18 M
+DONE

@@ -1,0 +1,26 @@
+01:55:35 clock offset Pi-host 0.09 s
+Connected to TC66C via Bluetooth
+01:55:39 meter ble
+01:55:43 === block speedup
+01:56:48 idle done
+01:57:43 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'speedup', 'round': 0} fps 1.009 rec None  80.4 2400.0 
+01:59:21 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 39.1, 'block': 'speedup', 'round': 0} fps 1.757 rec None  81.5 2400.0 
+02:01:03 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 42.1, 'block': 'speedup', 'round': 0} fps 2.328 rec None FLAGGED 79.3 2256.4 
+02:02:42 throughput yolov8s tflite cf {'attempt': 1, 'cool_wait_s': 48.1, 'block': 'speedup', 'round': 0} fps 2.317 rec None FLAGGED 79.3 2289.5 
+02:04:23 throughput yolov8s tflite cf {'attempt': 2, 'cool_wait_s': 51.1, 'block': 'speedup', 'round': 0} fps 2.277 rec None FLAGGED 78.75 2105.3 
+02:06:01 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 39.1, 'block': 'speedup', 'round': 0} fps 4.682 rec None  78.2 2400.0 
+02:07:14 idle done
+02:08:07 throughput yolov8s fp32 pypi {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'speedup', 'round': 1} fps 1.764 rec None  80.4 2400.0 
+02:09:39 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'speedup', 'round': 1} fps 2.335 rec None FLAGGED 79.3 2363.2 
+02:11:16 throughput yolov8s tflite cf {'attempt': 1, 'cool_wait_s': 45.1, 'block': 'speedup', 'round': 1} fps 2.315 rec None FLAGGED 79.3 2215.8 
+02:12:51 throughput yolov8s tflite cf {'attempt': 2, 'cool_wait_s': 45.1, 'block': 'speedup', 'round': 1} fps 2.309 rec None FLAGGED 80.4 2220.5 
+02:14:34 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 45.1, 'block': 'speedup', 'round': 1} fps 4.671 rec None  77.65 2400.0 
+02:16:08 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'speedup', 'round': 1} fps 1.01 rec None  81.5 2400.0 
+02:17:21 idle done
+02:18:12 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'speedup', 'round': 2} fps 2.356 rec None FLAGGED 78.75 2326.3 
+02:19:45 throughput yolov8s tflite cf {'attempt': 1, 'cool_wait_s': 42.1, 'block': 'speedup', 'round': 2} fps 2.336 rec None FLAGGED 80.4 2215.8 
+02:21:21 throughput yolov8s tflite cf {'attempt': 2, 'cool_wait_s': 45.1, 'block': 'speedup', 'round': 2} fps 2.347 rec None FLAGGED 79.85 2252.7 
+02:22:59 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 39.1, 'block': 'speedup', 'round': 2} fps 4.653 rec None  78.2 2400.0 
+02:24:38 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'speedup', 'round': 2} fps 1.005 rec None FLAGGED 82.05 2393.9 
+02:26:21 throughput yolov8s fp32 cf {'attempt': 1, 'cool_wait_s': 48.1, 'block': 'speedup', 'round': 2} fps 1.006 rec None FLAGGED 82.6 2385.8 
+02:27:03 SESSION_END 4855 power readings

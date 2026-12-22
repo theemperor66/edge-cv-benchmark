@@ -1,0 +1,19 @@
+# Host / control machine (orchestration, accuracy evaluation, plotting).
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.0
+onnx>=1.12
+onnxruntime>=1.15
+onnxslim>=0.1
+timm>=0.9.12
+opencv-python>=4.8
+pillow>=10.0
+numpy>=1.24,<2
+pandas>=2.0
+pycocotools>=2.0.6
+matplotlib>=3.7
+seaborn>=0.12
+psutil>=5.9
+tqdm>=4.65
+pyyaml>=6.0
+ftfy>=6.1.1

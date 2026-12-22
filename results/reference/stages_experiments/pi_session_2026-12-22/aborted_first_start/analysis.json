@@ -1,0 +1,306 @@
+{
+ "speedup": {
+  "fp32_pytorch_condaforge": {
+   "valid": {
+    "fps": {
+     "mean": 1.0019024386463316,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "median_ms": {
+     "mean": 997.5539799997932,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "power_w": {
+     "mean": 7.609151592356688,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "e_inf_j": {
+     "mean": 7.5947031356041,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    }
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "fp32_pytorch_pypi": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 1,
+    "fps": {
+     "mean": 1.7257620103002889,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "median_ms": {
+     "mean": 573.5137739998208,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "power_w": {
+     "mean": 7.778021875,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    },
+    "e_inf_j": {
+     "mean": 4.507007240034561,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 1
+    }
+   }
+  },
+  "fp32_litert": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "int8_litert": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "ratios": {
+   "fp32_pytorch_condaforge/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_pypi/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_condaforge/fp32_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_pypi/fp32_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_litert/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_condaforge/fp32_pytorch_pypi": {
+    "latency": null,
+    "energy": null
+   }
+  }
+ },
+ "speedup18": {
+  "fp32_pytorch_condaforge": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "fp32_pytorch_pypi": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "fp32_litert": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "int8_litert": {
+   "valid": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "flagged": {
+    "n": 0,
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   }
+  },
+  "ratios": {
+   "fp32_pytorch_condaforge/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_pypi/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_condaforge/fp32_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_pypi/fp32_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_litert/int8_litert": {
+    "latency": null,
+    "energy": null
+   },
+   "fp32_pytorch_condaforge/fp32_pytorch_pypi": {
+    "latency": null,
+    "energy": null
+   }
+  }
+ },
+ "indexing": {
+  "noise": {
+   "pairs": 0,
+   "flagged": 0,
+   "detection": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "with_db": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "dfps_pct": null,
+   "dlat_ms": null,
+   "denergy_pct": null,
+   "records_per_frame": null,
+   "db_size_mb": null,
+   "by_order": {
+    "detection_first": null,
+    "db_first": null
+   }
+  },
+  "real": {
+   "pairs": 0,
+   "flagged": 0,
+   "detection": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "with_db": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "dfps_pct": null,
+   "dlat_ms": null,
+   "denergy_pct": null,
+   "records_per_frame": null,
+   "db_size_mb": null,
+   "by_order": {
+    "detection_first": null,
+    "db_first": null
+   }
+  }
+ },
+ "governor": {
+  "ondemand": {
+   "load": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "idle_w": null,
+   "flagged": 0
+  },
+  "performance": {
+   "load": {
+    "fps": null,
+    "median_ms": null,
+    "power_w": null,
+    "e_inf_j": null
+   },
+   "idle_w": null,
+   "flagged": 0
+  }
+ },
+ "repeats": {},
+ "idle_performance_w": {
+  "mean": 3.019154368932039,
+  "lo": NaN,
+  "hi": NaN,
+  "n": 1
+ },
+ "quality": {
+  "windows": 2,
+  "flagged": 1,
+  "failed": 0,
+  "power_readings": 877,
+  "min_readings_per_window": 103
+ }
+}

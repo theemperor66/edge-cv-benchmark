@@ -1,0 +1,197 @@
+{
+  "source_run": "results/indexing_20260117_123542.csv",
+  "conditions": [
+    {
+      "variant": "fp32",
+      "resolution": "640x480",
+      "n_rep": 5,
+      "one_record_per_frame": true,
+      "frames_per_window_det_idx": {
+        "min": 34,
+        "max": 37,
+        "mean": 35.2
+      },
+      "window_s": {
+        "min": 15.1,
+        "max": 15.41
+      },
+      "fps_det_only_mean": 2.2606,
+      "fps_det_idx_mean": 2.2972,
+      "agg_file_fps_det_only": 2.2606,
+      "agg_file_fps_det_idx": 2.2972,
+      "agg_matches_rep_mean": true,
+      "delta_fps_pct_per_rep": [
+        3.12,
+        3.92,
+        -2.09,
+        1.92,
+        1.23
+      ],
+      "delta_fps_pct_mean": 1.62,
+      "delta_fps_pct_sd": 2.32,
+      "delta_fps_pct_t95": [
+        -1.26,
+        4.51
+      ],
+      "delta_fps_pct_of_means": 1.62,
+      "delta_energy_pct_mean": -2.63,
+      "delta_energy_pct_t95": [
+        -5.56,
+        0.3
+      ],
+      "energy_det_only_mean_j": 2.3406,
+      "energy_det_idx_mean_j": 2.2784
+    },
+    {
+      "variant": "fp32",
+      "resolution": "1280x720",
+      "n_rep": 5,
+      "one_record_per_frame": true,
+      "frames_per_window_det_idx": {
+        "min": 11,
+        "max": 11,
+        "mean": 11.0
+      },
+      "window_s": {
+        "min": 16.3,
+        "max": 16.43
+      },
+      "fps_det_only_mean": 0.6623,
+      "fps_det_idx_mean": 0.6711,
+      "agg_file_fps_det_only": 0.6623,
+      "agg_file_fps_det_idx": 0.6711,
+      "agg_matches_rep_mean": true,
+      "delta_fps_pct_per_rep": [
+        1.91,
+        1.11,
+        1.13,
+        1.49,
+        1.06
+      ],
+      "delta_fps_pct_mean": 1.34,
+      "delta_fps_pct_sd": 0.36,
+      "delta_fps_pct_t95": [
+        0.89,
+        1.79
+      ],
+      "delta_fps_pct_of_means": 1.34,
+      "delta_energy_pct_mean": -2.57,
+      "delta_energy_pct_t95": [
+        -5.18,
+        0.04
+      ],
+      "energy_det_only_mean_j": 7.3051,
+      "energy_det_idx_mean_j": 7.1151
+    },
+    {
+      "variant": "int8",
+      "resolution": "640x480",
+      "n_rep": 5,
+      "one_record_per_frame": true,
+      "frames_per_window_det_idx": {
+        "min": 66,
+        "max": 67,
+        "mean": 66.2
+      },
+      "window_s": {
+        "min": 15.04,
+        "max": 15.11
+      },
+      "fps_det_only_mean": 4.2682,
+      "fps_det_idx_mean": 4.3869,
+      "agg_file_fps_det_only": 4.2682,
+      "agg_file_fps_det_idx": 4.3869,
+      "agg_matches_rep_mean": true,
+      "delta_fps_pct_per_rep": [
+        3.32,
+        3.46,
+        1.55,
+        3.5,
+        2.12
+      ],
+      "delta_fps_pct_mean": 2.79,
+      "delta_fps_pct_sd": 0.89,
+      "delta_fps_pct_t95": [
+        1.68,
+        3.9
+      ],
+      "delta_fps_pct_of_means": 2.78,
+      "delta_energy_pct_mean": -2.83,
+      "delta_energy_pct_t95": [
+        -5.25,
+        -0.42
+      ],
+      "energy_det_only_mean_j": 1.1426,
+      "energy_det_idx_mean_j": 1.1099
+    },
+    {
+      "variant": "int8",
+      "resolution": "1280x720",
+      "n_rep": 5,
+      "one_record_per_frame": true,
+      "frames_per_window_det_idx": {
+        "min": 69,
+        "max": 70,
+        "mean": 69.2
+      },
+      "window_s": {
+        "min": 15.07,
+        "max": 15.19
+      },
+      "fps_det_only_mean": 4.4537,
+      "fps_det_idx_mean": 4.5698,
+      "agg_file_fps_det_only": 4.4537,
+      "agg_file_fps_det_idx": 4.5698,
+      "agg_matches_rep_mean": true,
+      "delta_fps_pct_per_rep": [
+        2.9,
+        1.02,
+        1.3,
+        4.29,
+        3.57
+      ],
+      "delta_fps_pct_mean": 2.62,
+      "delta_fps_pct_sd": 1.42,
+      "delta_fps_pct_t95": [
+        0.85,
+        4.38
+      ],
+      "delta_fps_pct_of_means": 2.61,
+      "delta_energy_pct_mean": -2.87,
+      "delta_energy_pct_t95": [
+        -3.8,
+        -1.93
+      ],
+      "energy_det_only_mean_j": 1.1351,
+      "energy_det_idx_mean_j": 1.1025
+    }
+  ],
+  "fixed_frequency": {
+    "indexing_20260118_182823.csv": {
+      "n_rep": 1,
+      "frames_det_idx": 270,
+      "window_s": 60.1,
+      "fps_det_only": 4.5027,
+      "fps_det_idx": 4.4961,
+      "delta_fps_pct": -0.148,
+      "energy_det_only_j": 1.0614,
+      "energy_det_idx_j": 1.1217,
+      "delta_energy_pct": 5.68,
+      "p_compute_det_only_w": 4.779,
+      "p_compute_det_idx_w": 5.043
+    },
+    "indexing_20260118_183144.csv": {
+      "n_rep": 1,
+      "frames_det_idx": 265,
+      "window_s": 60.2,
+      "fps_det_only": 4.4228,
+      "fps_det_idx": 4.4037,
+      "delta_fps_pct": -0.43,
+      "energy_det_only_j": 0.9393,
+      "energy_det_idx_j": 0.964,
+      "delta_energy_pct": 2.63,
+      "p_compute_det_only_w": 4.154,
+      "p_compute_det_idx_w": 4.245
+    }
+  }
+}

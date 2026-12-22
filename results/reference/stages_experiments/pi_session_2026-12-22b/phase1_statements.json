@@ -1,0 +1,79 @@
+{
+ "models": 13,
+ "windows": 38,
+ "rho_latency_january": 0.984,
+ "rho_energy_january": 0.989,
+ "rho_map_latency": 0.907,
+ "rho_map_energy": 0.923,
+ "rho_map_latency_january": 0.89,
+ "factor": [
+  0.94,
+  2.23
+ ],
+ "nfa1": [
+  "mobilenetv3_ssd",
+  "yolov5n",
+  "yolov8n",
+  "mobilevitv2_ssd_0.5",
+  "mobilevitv2_ssd_1.0",
+  "yolo12n"
+ ],
+ "nfa2": [
+  "mobilenetv3_ssd",
+  "yolov5n",
+  "yolov5s",
+  "yolov8n",
+  "yolov8s",
+  "mobilevitv2_ssd_0.5",
+  "mobilevitv2_ssd_1.0",
+  "yolo12n",
+  "yolo12s"
+ ],
+ "nfa1_january": [
+  "mobilenetv3_ssd",
+  "yolov5n",
+  "yolov8n",
+  "mobilevitv2_ssd_0.5",
+  "mobilevitv2_ssd_1.0"
+ ],
+ "nfa2_january": [
+  "mobilenetv3_ssd",
+  "yolov5n",
+  "yolov5s",
+  "yolov8n",
+  "mobilevitv2_ssd_0.5",
+  "mobilevitv2_ssd_1.0",
+  "yolo12n"
+ ],
+ "pareto_latency": [
+  "mobilenetv3_ssd",
+  "mobilevitv2_ssd_0.5",
+  "yolov5n",
+  "yolov8n",
+  "yolo12n",
+  "yolov5s",
+  "yolov8s",
+  "yolo12s",
+  "yolo_nas_s",
+  "rtdetr_l"
+ ],
+ "pareto_3d": [
+  "mobilenetv3_ssd",
+  "mobilevitv2_ssd_0.5",
+  "yolov5n",
+  "yolov8n",
+  "yolo12n",
+  "yolov5s",
+  "yolov8s",
+  "yolo12s",
+  "yolo_nas_s",
+  "rtdetr_l"
+ ],
+ "throttled": [
+  "vitdet_b"
+ ],
+ "half95_latency_pct": 8.8,
+ "half95_energy_pct": 25.5,
+ "cv_latency_pct": 3.6,
+ "ratio_e": 318
+}

@@ -1,0 +1,17 @@
+{
+  "model": "detr",
+  "subset_images": 2000,
+  "point_map_50_95": 0.4194,
+  "point_map_50": 0.6156,
+  "baseline_map_50_95": 0.4161153504237164,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.4077,
+  "ci_upper": 0.4379,
+  "boot_mean": 0.4244,
+  "boot_sd": 0.0078,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-06-21T19:29:20.687330"
+}

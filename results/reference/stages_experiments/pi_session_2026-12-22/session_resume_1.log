@@ -1,0 +1,79 @@
+03:05:11 clock offset Pi-host 0.163 s
+Connected to TC66C via Bluetooth
+03:05:14 meter ble
+03:05:18 === block indexing
+03:06:23 idle done
+03:07:14 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'indexing', 'cond': 'noise', 'round': 0, 'pos': 0} fps 4.681 rec None  72.15 2400.0 
+03:08:18 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 6.0, 'block': 'indexing', 'cond': 'noise', 'round': 0, 'pos': 1} fps 4.655 rec 187  76.55 2400.0 
+03:09:44 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'indexing', 'cond': 'noise', 'round': 1, 'pos': 0} fps 4.663 rec 187  77.1 2400.0 
+03:11:09 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'indexing', 'cond': 'noise', 'round': 1, 'pos': 1} fps 4.672 rec None  77.65 2400.0 
+03:12:40 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'noise', 'round': 2, 'pos': 0} fps 4.673 rec None  77.65 2400.0 
+03:14:15 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'noise', 'round': 2, 'pos': 1} fps 4.651 rec 187  77.65 2400.0 
+03:15:48 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'noise', 'round': 3, 'pos': 0} fps 4.663 rec 187  77.1 2400.0 
+03:17:22 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'noise', 'round': 3, 'pos': 1} fps 4.685 rec None  78.2 2400.0 
+03:18:56 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'noise', 'round': 4, 'pos': 0} fps 4.693 rec None  77.65 2400.0 
+03:20:28 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'noise', 'round': 4, 'pos': 1} fps 4.66 rec 187  78.2 2400.0 
+03:21:41 idle done
+03:22:32 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'indexing', 'cond': 'noise', 'round': 5, 'pos': 0} fps 4.659 rec 187  76.0 2400.0 
+03:23:59 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'noise', 'round': 5, 'pos': 1} fps 4.662 rec None  77.65 2400.0 
+03:25:30 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'noise', 'round': 6, 'pos': 0} fps 4.665 rec None  77.65 2400.0 
+03:27:06 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'noise', 'round': 6, 'pos': 1} fps 4.645 rec 187  77.1 2400.0 
+03:28:32 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'indexing', 'cond': 'noise', 'round': 7, 'pos': 0} fps 4.66 rec 187  78.2 2400.0 
+03:30:11 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 42.1, 'block': 'indexing', 'cond': 'noise', 'round': 7, 'pos': 1} fps 4.693 rec None  77.65 2400.0 
+03:31:42 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'noise', 'round': 8, 'pos': 0} fps 4.665 rec None  78.2 2400.0 
+03:33:11 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'noise', 'round': 8, 'pos': 1} fps 4.654 rec 187  78.2 2400.0 
+03:34:50 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 39.1, 'block': 'indexing', 'cond': 'noise', 'round': 9, 'pos': 0} fps 4.645 rec 187  78.2 2400.0 
+03:36:18 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'noise', 'round': 9, 'pos': 1} fps 4.674 rec None  78.2 2400.0 
+03:37:31 idle done
+03:38:22 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'indexing', 'cond': 'real', 'round': 0, 'pos': 0} fps 4.656 rec None  76.0 2400.0 
+03:39:44 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'indexing', 'cond': 'real', 'round': 0, 'pos': 1} fps 4.455 rec 952  76.55 2400.0 
+03:41:18 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'real', 'round': 1, 'pos': 0} fps 4.436 rec 950  77.1 2400.0 
+03:42:47 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'real', 'round': 1, 'pos': 1} fps 4.659 rec None  77.65 2400.0 
+03:44:21 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'indexing', 'cond': 'real', 'round': 2, 'pos': 0} fps 4.67 rec None  77.65 2400.0 
+03:45:53 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 2, 'pos': 1} fps 4.443 rec 952  76.55 2400.0 
+03:47:22 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'real', 'round': 3, 'pos': 0} fps 4.448 rec 950  77.1 2400.0 
+03:48:54 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 3, 'pos': 1} fps 4.65 rec None  78.2 2400.0 
+03:50:23 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'real', 'round': 4, 'pos': 0} fps 4.66 rec None  78.2 2400.0 
+03:51:55 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 4, 'pos': 1} fps 4.445 rec 950  76.55 2400.0 
+03:53:08 idle done
+03:54:00 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'indexing', 'cond': 'real', 'round': 5, 'pos': 0} fps 4.455 rec 952  74.35 2400.0 
+03:55:21 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'indexing', 'cond': 'real', 'round': 5, 'pos': 1} fps 4.656 rec None  77.65 2400.0 
+03:56:52 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 6, 'pos': 0} fps 4.666 rec None  78.2 2400.0 
+03:58:15 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'indexing', 'cond': 'real', 'round': 6, 'pos': 1} fps 4.481 rec 954  77.1 2400.0 
+03:59:53 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 39.1, 'block': 'indexing', 'cond': 'real', 'round': 7, 'pos': 0} fps 4.449 rec 952  76.55 2400.0 
+04:01:25 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 7, 'pos': 1} fps 4.657 rec None  77.65 2400.0 
+04:02:53 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'real', 'round': 8, 'pos': 0} fps 4.674 rec None  77.65 2400.0 
+04:04:18 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'indexing', 'cond': 'real', 'round': 8, 'pos': 1} fps 4.464 rec 952  77.65 2400.0 
+04:05:51 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'indexing', 'cond': 'real', 'round': 9, 'pos': 0} fps 4.449 rec 952  77.1 2400.0 
+04:07:19 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'indexing', 'cond': 'real', 'round': 9, 'pos': 1} fps 4.662 rec None  77.65 2400.0 
+04:07:27 === block threads
+04:08:34 idle done
+04:09:29 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads', 'round': 0, 'threads': 3} fps 1.008 rec None  80.4 2400.0 
+04:11:04 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 36.1, 'block': 'threads', 'round': 0, 'threads': 3} fps 2.41 rec None FLAGGED 85.35 2303.6 
+04:12:50 throughput yolov8s tflite cf {'attempt': 1, 'cool_wait_s': 54.2, 'block': 'threads', 'round': 0, 'threads': 3} fps 2.402 rec None FLAGGED 84.25 2326.7 
+04:14:35 throughput yolov8s tflite cf {'attempt': 2, 'cool_wait_s': 54.2, 'block': 'threads', 'round': 0, 'threads': 3} fps 2.417 rec None FLAGGED 84.25 2327.2 
+04:16:19 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 45.2, 'block': 'threads', 'round': 0, 'threads': 3} fps 4.431 rec None  74.35 2400.0 
+04:17:51 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'threads', 'round': 0, 'threads': 4} fps 1.236 rec None FLAGGED 85.35 2198.1 
+04:19:40 throughput yolov8s fp32 cf {'attempt': 1, 'cool_wait_s': 54.2, 'block': 'threads', 'round': 0, 'threads': 4} fps 1.227 rec None FLAGGED 85.35 2190.2 
+04:21:32 throughput yolov8s fp32 cf {'attempt': 2, 'cool_wait_s': 57.2, 'block': 'threads', 'round': 0, 'threads': 4} fps 1.228 rec None FLAGGED 85.35 2175.6 
+04:22:45 idle done
+04:23:37 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads', 'round': 1, 'threads': 3} fps 2.412 rec None FLAGGED 83.7 2348.9 
+04:25:20 throughput yolov8s tflite cf {'attempt': 1, 'cool_wait_s': 51.2, 'block': 'threads', 'round': 1, 'threads': 3} fps 2.4 rec None FLAGGED 84.25 2333.0 
+04:27:05 throughput yolov8s tflite cf {'attempt': 2, 'cool_wait_s': 54.2, 'block': 'threads', 'round': 1, 'threads': 3} fps 2.4 rec None FLAGGED 84.8 2312.8 
+04:28:48 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 45.1, 'block': 'threads', 'round': 1, 'threads': 3} fps 4.442 rec None  74.35 2400.0 
+04:30:24 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'threads', 'round': 1, 'threads': 4} fps 1.237 rec None FLAGGED 85.9 2183.7 
+Traceback (most recent call last):
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 178, in <module>
+    finally: maxfreq(2400000)
+    
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 127, in b_threads
+    cur = lambda: pi("cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq").stdout.strip()
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 98, in work
+    k = {**k, "kind": kind}; q = [s for s in q if all(s.get(a) == v for a, v in k.items())]
+            ^^^^^^
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 72, in cool
+    except ValueError: pass
+    ^^^^^^^^^
+KeyboardInterrupt
+04:30:43 SESSION_END 13171 power readings

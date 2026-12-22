@@ -1,0 +1,11 @@
+query,object_p10,attribute_p10,dominant_error
+a person wearing a red shirt,10,10,none
+a red car,8,7,red non-car objects (suitcase/cake)
+a yellow bus,10,7,white-liveried + 1 red bus
+a blue car,7,5,silver cars + blue bus/train
+a white truck,7,5,dark trucks + white car
+a red umbrella,9,5,pink/brown/dark umbrellas + red toothbrush
+a black and white cat,8,5,all-black/gray/white cats
+a black dog,4,4,black cows + bear (colour vs species)
+MEAN,7.875,6.0,colour is the dominant error mode (object noun ~0.79-0.85 right)
+NOTE,,,"Manual adjudication by visual inspection of top-10 montages; relevance = queried colour present AND queried object type (car admits car/SUV/pickup/van, not bus/train). n=8 free-text queries, illustrative; secondary to the GT-labelled class-level metric."

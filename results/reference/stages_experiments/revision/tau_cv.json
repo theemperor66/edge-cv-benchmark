@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-21T14:38:38.272849",
+  "script": "scripts/revision/eval_tau_cv.py",
+  "model": "BAAI/bge-small-en-v1.5",
+  "n_in_vocab": 78,
+  "n_oov": 36,
+  "tau_grid": [
+    0.0,
+    0.9,
+    0.025
+  ],
+  "in_sample": {
+    "tau": 0.75,
+    "precision": 0.9487,
+    "recall": 0.9487,
+    "f1": 0.9487,
+    "oov_reject_rate": 0.8889
+  },
+  "fidelity_ok": true,
+  "loo": {
+    "precision": 0.9136,
+    "recall": 0.9487,
+    "f1": 0.9308,
+    "oov_reject_rate": 0.8056,
+    "counts": {
+      "tp": 74,
+      "fp_wrong": 0,
+      "fn": 4,
+      "fp_oov": 7,
+      "tn": 29
+    },
+    "tau_selected": {
+      "min": 0.725,
+      "max": 0.75,
+      "share_equal_in_sample": 0.9737
+    }
+  },
+  "stratified_2fold_x200": {
+    "seed": 42,
+    "precision": {
+      "median": 0.9259,
+      "p2_5": 0.9136,
+      "p97_5": 0.9367
+    },
+    "recall": {
+      "median": 0.9615,
+      "p2_5": 0.8971,
+      "p97_5": 0.9744
+    },
+    "f1": {
+      "median": 0.9427,
+      "p2_5": 0.9139,
+      "p97_5": 0.9441
+    },
+    "oov_reject_rate": {
+      "median": 0.8333,
+      "p2_5": 0.8056,
+      "p97_5": 0.8611
+    },
+    "tau_selected": {
+      "min": 0.725,
+      "max": 0.775,
+      "median": 0.75
+    }
+  }
+}

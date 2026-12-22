@@ -1,0 +1,44 @@
+{
+ "yolov8s": {
+  "own": 0.398563,
+  "pycoco_100": 0.4007,
+  "pycoco_nocap": -1.0,
+  "n_pred": 12064
+ },
+ "yolov8s_fp32_onnx": {
+  "own": 0.445657,
+  "pycoco_100": 0.4505,
+  "pycoco_nocap": -1.0,
+  "n_pred": 209994
+ },
+ "yolov8s_ptq_int8": {
+  "own": 0.444805,
+  "pycoco_100": 0.4496,
+  "pycoco_nocap": -1.0,
+  "n_pred": 212730
+ },
+ "yolov8s_qat_int8": {
+  "own": 0.41562,
+  "pycoco_100": 0.4199,
+  "pycoco_nocap": -1.0,
+  "n_pred": 164686
+ },
+ "yolo12s": {
+  "own": 0.41676,
+  "pycoco_100": 0.4186,
+  "pycoco_nocap": -1.0,
+  "n_pred": 11046
+ },
+ "yolo26s_fp32_c001": {
+  "own": 0.481653,
+  "pycoco_100": 0.4867,
+  "pycoco_nocap": -1.0,
+  "n_pred": 254748
+ },
+ "yolo26s_int8": {
+  "own": 0.480116,
+  "pycoco_100": 0.485,
+  "pycoco_nocap": -1.0,
+  "n_pred": 198037
+ }
+}

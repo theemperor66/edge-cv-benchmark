@@ -1,0 +1,32 @@
+{
+  "resolution_check": {
+    "yolov5n.pt": "yolov5nu.pt",
+    "yolov5s.pt": "yolov5su.pt"
+  },
+  "models": {
+    "yolov5nu.pt": {
+      "params_M": 2.655,
+      "gflops_640": 7.84,
+      "fused_params_M": 2.649,
+      "fused_gflops_640": 7.73
+    },
+    "yolov5su.pt": {
+      "params_M": 9.153,
+      "gflops_640": 24.21,
+      "fused_params_M": 9.142,
+      "fused_gflops_640": 24.0
+    },
+    "yolov8n.pt": {
+      "params_M": 3.157,
+      "gflops_640": 8.86,
+      "fused_params_M": 3.152,
+      "fused_gflops_640": 8.75
+    },
+    "yolov8s.pt": {
+      "params_M": 11.167,
+      "gflops_640": 28.82,
+      "fused_params_M": 11.157,
+      "fused_gflops_640": 28.61
+    }
+  }
+}

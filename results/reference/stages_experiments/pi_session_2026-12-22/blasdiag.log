@@ -1,0 +1,39 @@
+START Tue 22 Dec 06:02:44 CET 2026
+Executing transaction: ...working... done
+Executing transaction: ...working... done
+lrwxrwxrwx 1 zaid zaid 23 Dec 22 06:02 ~/ob30/lib/libopenblas.so.0 -> libopenblasp-r0.3.30.so
+lrwxrwxrwx 1 zaid zaid 23 Dec 22 06:02 ~/obomp/lib/libopenblas.so.0 -> libopenblasp-r0.3.34.so
+RES 0.3.34-pthreads(default) yolo12n median 1934 min 1512 max 2145 busy cores 3.88 torch threads 3
+throttled=0xf0000
+RES 0.3.30-pthreads(Jan-era) yolo12n median 1657 min 1284 max 2516 busy cores 3.87 torch threads 3
+throttled=0xf0000
+RES 0.3.34-openmp yolo12n median 354 min 285 max 400 busy cores 3.0 torch threads 3
+throttled=0xf0000
+RES 0.3.34 BLAS=1 yolo12n median 368 min 295 max 415 busy cores 3.0 torch threads 3
+throttled=0xf0000
+RES 0.3.34 KMP_BLOCKTIME=0 yolo12n median 546 min 489 max 597 busy cores 3.43 torch threads 3
+throttled=0xf0000
+RES PyPI yolo12n median 282 min 245 max 349 busy cores 3.17 torch threads 3
+throttled=0xf0000
+RES 0.3.34-pthreads(default) yolo12n median 1523 min 1158 max 2359 busy cores 3.85 torch threads 3
+throttled=0xf0000
+RES 0.3.30-pthreads(Jan-era) yolo12n median 1802 min 1281 max 2291 busy cores 3.87 torch threads 3
+throttled=0xf0000
+RES 0.3.34-openmp yolo12n median 354 min 285 max 400 busy cores 3.0 torch threads 3
+throttled=0xf0000
+RES 0.3.34 BLAS=1 yolo12n median 365 min 295 max 415 busy cores 3.0 torch threads 3
+throttled=0xf0000
+RES 0.3.34 KMP_BLOCKTIME=0 yolo12n median 529 min 446 max 637 busy cores 3.41 torch threads 3
+throttled=0xf0000
+RES PyPI yolo12n median 280 min 243 max 365 busy cores 3.18 torch threads 3
+throttled=0xf0000
+RES 0.3.34-pthreads(default) yolo12s median 2369 min 1603 max 3008 busy cores 3.74 torch threads 3
+throttled=0xf0000
+RES 0.3.30-pthreads(Jan-era) yolo12s median 1934 min 1448 max 2590 busy cores 3.68 torch threads 3
+throttled=0xf0000
+RES 0.3.34 BLAS=1 yolo12s median 770 min 663 max 951 busy cores 3.0 torch threads 3
+throttled=0xf0000
+RES PyPI yolo12s median 571 min 506 max 724 busy cores 3.26 torch threads 3
+throttled=0xf0000
+RES 0.3.34-pthreads(default) rtdetr_l median 4923 min 4470 max 5706 busy cores 3.47 torch threads 3
+throttled=0xf0000

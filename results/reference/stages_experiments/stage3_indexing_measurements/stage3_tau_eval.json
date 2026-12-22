@@ -1,0 +1,824 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "dim": 384,
+  "n_classes": 80,
+  "n_in_vocab": 78,
+  "n_oov": 36,
+  "precision_at_k": {
+    "1": 0.9871794871794872,
+    "3": 0.9871794871794872,
+    "5": 0.9871794871794872
+  },
+  "tau_sweep": [
+    {
+      "tau": 0.0,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.025,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.05,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.075,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.1,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.125,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.15,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.175,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.2,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.225,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.25,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.275,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.3,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.325,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.35,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.375,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.4,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.425,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.45,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.475,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.5,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.525,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.55,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.575,
+      "precision": 0.6754,
+      "recall": 0.9872,
+      "f1": 0.8021,
+      "oov_reject_rate": 0.0,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 36,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "tau": 0.6,
+      "precision": 0.6814,
+      "recall": 0.9872,
+      "f1": 0.8063,
+      "oov_reject_rate": 0.0278,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 35,
+      "fn": 0,
+      "tn": 1
+    },
+    {
+      "tau": 0.625,
+      "precision": 0.7064,
+      "recall": 0.9872,
+      "f1": 0.8235,
+      "oov_reject_rate": 0.1389,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 31,
+      "fn": 0,
+      "tn": 5
+    },
+    {
+      "tau": 0.65,
+      "precision": 0.7333,
+      "recall": 0.9872,
+      "f1": 0.8415,
+      "oov_reject_rate": 0.25,
+      "tp": 77,
+      "fp_wrong": 1,
+      "fp_oov": 27,
+      "fn": 0,
+      "tn": 9
+    },
+    {
+      "tau": 0.675,
+      "precision": 0.7835,
+      "recall": 0.9744,
+      "f1": 0.8686,
+      "oov_reject_rate": 0.4444,
+      "tp": 76,
+      "fp_wrong": 1,
+      "fp_oov": 20,
+      "fn": 1,
+      "tn": 16
+    },
+    {
+      "tau": 0.7,
+      "precision": 0.8172,
+      "recall": 0.9744,
+      "f1": 0.8889,
+      "oov_reject_rate": 0.5556,
+      "tp": 76,
+      "fp_wrong": 1,
+      "fp_oov": 16,
+      "fn": 1,
+      "tn": 20
+    },
+    {
+      "tau": 0.725,
+      "precision": 0.9157,
+      "recall": 0.9744,
+      "f1": 0.9441,
+      "oov_reject_rate": 0.8056,
+      "tp": 76,
+      "fp_wrong": 0,
+      "fp_oov": 7,
+      "fn": 2,
+      "tn": 29
+    },
+    {
+      "tau": 0.75,
+      "precision": 0.9487,
+      "recall": 0.9487,
+      "f1": 0.9487,
+      "oov_reject_rate": 0.8889,
+      "tp": 74,
+      "fp_wrong": 0,
+      "fp_oov": 4,
+      "fn": 4,
+      "tn": 32
+    },
+    {
+      "tau": 0.775,
+      "precision": 0.9714,
+      "recall": 0.8718,
+      "f1": 0.9189,
+      "oov_reject_rate": 0.9444,
+      "tp": 68,
+      "fp_wrong": 0,
+      "fp_oov": 2,
+      "fn": 10,
+      "tn": 34
+    },
+    {
+      "tau": 0.8,
+      "precision": 0.9839,
+      "recall": 0.7821,
+      "f1": 0.8714,
+      "oov_reject_rate": 0.9722,
+      "tp": 61,
+      "fp_wrong": 0,
+      "fp_oov": 1,
+      "fn": 17,
+      "tn": 35
+    },
+    {
+      "tau": 0.825,
+      "precision": 0.9828,
+      "recall": 0.7308,
+      "f1": 0.8382,
+      "oov_reject_rate": 0.9722,
+      "tp": 57,
+      "fp_wrong": 0,
+      "fp_oov": 1,
+      "fn": 21,
+      "tn": 35
+    },
+    {
+      "tau": 0.85,
+      "precision": 1.0,
+      "recall": 0.6026,
+      "f1": 0.752,
+      "oov_reject_rate": 1.0,
+      "tp": 47,
+      "fp_wrong": 0,
+      "fp_oov": 0,
+      "fn": 31,
+      "tn": 36
+    },
+    {
+      "tau": 0.875,
+      "precision": 1.0,
+      "recall": 0.3974,
+      "f1": 0.5688,
+      "oov_reject_rate": 1.0,
+      "tp": 31,
+      "fp_wrong": 0,
+      "fp_oov": 0,
+      "fn": 47,
+      "tn": 36
+    },
+    {
+      "tau": 0.9,
+      "precision": 1.0,
+      "recall": 0.2179,
+      "f1": 0.3579,
+      "oov_reject_rate": 1.0,
+      "tp": 17,
+      "fp_wrong": 0,
+      "fp_oov": 0,
+      "fn": 61,
+      "tn": 36
+    }
+  ],
+  "tau_star": {
+    "tau": 0.75,
+    "precision": 0.9487,
+    "recall": 0.9487,
+    "f1": 0.9487,
+    "oov_reject_rate": 0.8889,
+    "tp": 74,
+    "fp_wrong": 0,
+    "fp_oov": 4,
+    "fn": 4,
+    "tn": 32
+  },
+  "in_vocab_probe": [
+    [
+      "a pedestrian walking on the street",
+      "person"
+    ],
+    [
+      "a human being",
+      "person"
+    ],
+    [
+      "automobile",
+      "car"
+    ],
+    [
+      "a parked sedan",
+      "car"
+    ],
+    [
+      "a bike leaning on a wall",
+      "bicycle"
+    ],
+    [
+      "a motorbike",
+      "motorcycle"
+    ],
+    [
+      "an aeroplane in the sky",
+      "airplane"
+    ],
+    [
+      "a passenger jet",
+      "airplane"
+    ],
+    [
+      "a city bus",
+      "bus"
+    ],
+    [
+      "a freight lorry",
+      "truck"
+    ],
+    [
+      "a sailing boat",
+      "boat"
+    ],
+    [
+      "traffic signal lights",
+      "traffic light"
+    ],
+    [
+      "a wooden park bench",
+      "bench"
+    ],
+    [
+      "a small songbird",
+      "bird"
+    ],
+    [
+      "a domestic kitten",
+      "cat"
+    ],
+    [
+      "a puppy dog",
+      "dog"
+    ],
+    [
+      "a galloping horse",
+      "horse"
+    ],
+    [
+      "a flock of sheep",
+      "sheep"
+    ],
+    [
+      "a dairy cow",
+      "cow"
+    ],
+    [
+      "an elephant in the savanna",
+      "elephant"
+    ],
+    [
+      "a grizzly bear",
+      "bear"
+    ],
+    [
+      "a striped zebra",
+      "zebra"
+    ],
+    [
+      "a tall giraffe",
+      "giraffe"
+    ],
+    [
+      "a backpack rucksack",
+      "backpack"
+    ],
+    [
+      "an open umbrella in the rain",
+      "umbrella"
+    ],
+    [
+      "a leather handbag",
+      "handbag"
+    ],
+    [
+      "a silk necktie",
+      "tie"
+    ],
+    [
+      "a travel suitcase",
+      "suitcase"
+    ],
+    [
+      "a flying frisbee disc",
+      "frisbee"
+    ],
+    [
+      "a pair of skis",
+      "skis"
+    ],
+    [
+      "a snowboard",
+      "snowboard"
+    ],
+    [
+      "a sports ball football",
+      "sports ball"
+    ],
+    [
+      "a flying kite",
+      "kite"
+    ],
+    [
+      "a baseball bat",
+      "baseball bat"
+    ],
+    [
+      "a skateboard",
+      "skateboard"
+    ],
+    [
+      "a surfboard on the beach",
+      "surfboard"
+    ],
+    [
+      "a tennis racquet",
+      "tennis racket"
+    ],
+    [
+      "a glass bottle",
+      "bottle"
+    ],
+    [
+      "a glass of wine",
+      "wine glass"
+    ],
+    [
+      "a coffee mug",
+      "cup"
+    ],
+    [
+      "a dinner fork",
+      "fork"
+    ],
+    [
+      "a kitchen knife",
+      "knife"
+    ],
+    [
+      "a soup spoon",
+      "spoon"
+    ],
+    [
+      "a mixing bowl",
+      "bowl"
+    ],
+    [
+      "a ripe banana",
+      "banana"
+    ],
+    [
+      "a red apple",
+      "apple"
+    ],
+    [
+      "a ham sandwich",
+      "sandwich"
+    ],
+    [
+      "an orange fruit",
+      "orange"
+    ],
+    [
+      "broccoli florets",
+      "broccoli"
+    ],
+    [
+      "a carrot",
+      "carrot"
+    ],
+    [
+      "a hot dog sausage",
+      "hot dog"
+    ],
+    [
+      "a slice of pizza",
+      "pizza"
+    ],
+    [
+      "a glazed donut",
+      "donut"
+    ],
+    [
+      "a birthday cake",
+      "cake"
+    ],
+    [
+      "an armchair",
+      "chair"
+    ],
+    [
+      "a comfortable settee",
+      "couch"
+    ],
+    [
+      "a potted houseplant",
+      "potted plant"
+    ],
+    [
+      "a double bed",
+      "bed"
+    ],
+    [
+      "a dining table",
+      "dining table"
+    ],
+    [
+      "a flush toilet",
+      "toilet"
+    ],
+    [
+      "a flat-screen television",
+      "tv"
+    ],
+    [
+      "a laptop computer",
+      "laptop"
+    ],
+    [
+      "a computer mouse",
+      "mouse"
+    ],
+    [
+      "a remote control",
+      "remote"
+    ],
+    [
+      "a computer keyboard",
+      "keyboard"
+    ],
+    [
+      "a mobile phone",
+      "cell phone"
+    ],
+    [
+      "a microwave oven",
+      "microwave"
+    ],
+    [
+      "a kitchen oven",
+      "oven"
+    ],
+    [
+      "a bread toaster",
+      "toaster"
+    ],
+    [
+      "a kitchen sink",
+      "sink"
+    ],
+    [
+      "a refrigerator fridge",
+      "refrigerator"
+    ],
+    [
+      "a hardcover book",
+      "book"
+    ],
+    [
+      "a wall clock",
+      "clock"
+    ],
+    [
+      "a flower vase",
+      "vase"
+    ],
+    [
+      "a pair of scissors",
+      "scissors"
+    ],
+    [
+      "a plush teddy bear",
+      "teddy bear"
+    ],
+    [
+      "a hair dryer",
+      "hair drier"
+    ],
+    [
+      "a toothbrush",
+      "toothbrush"
+    ]
+  ],
+  "oov_probe": [
+    "volcano",
+    "galaxy",
+    "philosophy",
+    "thunderstorm",
+    "glacier",
+    "economics",
+    "helicopter",
+    "tractor",
+    "camel",
+    "piano",
+    "guitar",
+    "mountain range",
+    "river delta",
+    "planet mars",
+    "molecule",
+    "democracy",
+    "poetry",
+    "spreadsheet software",
+    "violin",
+    "saxophone",
+    "blockchain",
+    "kangaroo",
+    "penguin",
+    "octopus",
+    "waterfall",
+    "desert dune",
+    "constellation",
+    "calculus",
+    "submarine",
+    "windmill",
+    "lighthouse",
+    "cathedral",
+    "telescope",
+    "microscope",
+    "stethoscope",
+    "chandelier"
+  ],
+  "note": "off-Pi; accuracy/embeddings hardware-independent; Pi embedding latency unchanged",
+  "timestamp": "2026-05-17T00:06:36.008409"
+}

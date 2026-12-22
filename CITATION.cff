@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated bachelor's thesis."
+title: "Resource-efficient object detection, quantization and local semantic search on edge devices"
+authors:
+  - family-names: Marzguioui
+    given-names: Zaid
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+repository-code: "https://github.com/theemperor66/edge-cv-benchmark"

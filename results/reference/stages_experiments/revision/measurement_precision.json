@@ -1,0 +1,117 @@
+{
+ "stage1_within_run": {
+  "n_iter": 100,
+  "per_model": {
+   "mobilenetv3_ssd": {
+    "cv_pct": 12.99,
+    "sem_pct": 1.299
+   },
+   "yolov5n": {
+    "cv_pct": 0.166,
+    "sem_pct": 0.017
+   },
+   "yolov5s": {
+    "cv_pct": 0.284,
+    "sem_pct": 0.028
+   },
+   "yolov8n": {
+    "cv_pct": 1.709,
+    "sem_pct": 0.171
+   },
+   "yolov8s": {
+    "cv_pct": 2.145,
+    "sem_pct": 0.214
+   },
+   "yolo_nas_s": {
+    "cv_pct": 2.697,
+    "sem_pct": 0.27
+   },
+   "mobilevitv2_ssd_0.5": {
+    "cv_pct": 12.338,
+    "sem_pct": 1.234
+   },
+   "mobilevitv2_ssd_1.0": {
+    "cv_pct": 6.989,
+    "sem_pct": 0.699
+   },
+   "detr": {
+    "cv_pct": 0.992,
+    "sem_pct": 0.099
+   },
+   "rtdetr_l": {
+    "cv_pct": 1.775,
+    "sem_pct": 0.178
+   },
+   "vitdet_b": {
+    "cv_pct": 0.576,
+    "sem_pct": 0.058
+   },
+   "yolo12n": {
+    "cv_pct": 3.713,
+    "sem_pct": 0.371
+   },
+   "yolo12s": {
+    "cv_pct": 2.632,
+    "sem_pct": 0.263
+   }
+  },
+  "cv_pct_range_non_ssd": [
+   0.166,
+   3.713
+  ],
+  "cv_pct_range_ssd": [
+   6.989,
+   12.99
+  ],
+  "sem_pct_max": 1.299,
+  "n_non_ssd": 10,
+  "n_ssd": 3,
+  "energy_run_rate_vs_latency_run_pct_range": [
+   -6.855,
+   2.818
+  ]
+ },
+ "stage3_between_repetitions": {
+  "model": [
+   "yolov8s"
+  ],
+  "n_rep": 5,
+  "cv_fps_det_only_pct": {
+   "fp32_1280x720": 0.016,
+   "fp32_640x480": 3.256,
+   "int8_1280x720": 0.943,
+   "int8_640x480": 1.444
+  },
+  "cv_energy_det_only_pct": {
+   "fp32_1280x720": 2.252,
+   "fp32_640x480": 2.209,
+   "int8_1280x720": 1.19,
+   "int8_640x480": 2.098
+  },
+  "cv_fps_range_pct": [
+   0.016,
+   3.256
+  ],
+  "cv_energy_range_pct": [
+   1.19,
+   2.252
+  ]
+ },
+ "int8_cross_session_control": {
+  "file": "same YOLOv8s INT8 (dynamic-range) TFLite file",
+  "jan": {
+   "timestamp": "2026-01-16T13:02:02.452761",
+   "median_latency_ms": 217.72,
+   "energy_per_inference_j": 1.036,
+   "p_base_w": 2.27
+  },
+  "jun": {
+   "timestamp": "2026-06-23T22:22:56.132794",
+   "median_latency_ms": 217.79,
+   "energy_per_inference_j": 0.953,
+   "p_base_w": 2.74
+  },
+  "median_latency_diff_pct": 0.034,
+  "energy_diff_pct": -8.05
+ }
+}

@@ -1,0 +1,94 @@
+04:31:00 clock offset Pi-host 0.159 s
+Connected to TC66C via Bluetooth
+04:31:03 meter ble
+04:31:07 === block threads12
+04:32:12 idle done
+04:32:39 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads12', 'round': 0, 'threads': 3} fps 1.009 rec None  72.7 2400.0 
+04:33:23 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 15.1, 'block': 'threads12', 'round': 0, 'threads': 3} fps 2.456 rec None  74.9 2400.0 
+04:34:07 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 0, 'threads': 3} fps 4.43 rec None  68.3 2400.0 
+04:34:50 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 12.1, 'block': 'threads12', 'round': 0, 'threads': 4} fps 1.312 rec None  79.85 2400.0 
+04:35:39 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 1, 'threads': 3} fps 2.458 rec None  76.55 2400.0 
+04:36:26 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 1, 'threads': 3} fps 4.44 rec None  68.85 2400.0 
+04:37:10 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 12.0, 'block': 'threads12', 'round': 1, 'threads': 4} fps 1.313 rec None  80.4 2400.0 
+04:38:07 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'threads12', 'round': 1, 'threads': 3} fps 1.011 rec None  75.45 2400.0 
+04:39:17 idle done
+04:39:39 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads12', 'round': 2, 'threads': 3} fps 4.433 rec None  64.45 2400.0 
+04:40:13 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 3.0, 'block': 'threads12', 'round': 2, 'threads': 4} fps 1.312 rec None  79.3 2400.0 
+04:41:03 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 2, 'threads': 3} fps 1.008 rec None  74.9 2400.0 
+04:41:51 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 2, 'threads': 3} fps 2.46 rec None  76.0 2400.0 
+04:42:40 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 3, 'threads': 4} fps 1.315 rec None  79.85 2400.0 
+04:43:37 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'threads12', 'round': 3, 'threads': 3} fps 1.009 rec None  74.9 2400.0 
+04:44:23 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 3, 'threads': 3} fps 2.448 rec None  76.55 2400.0 
+04:45:10 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 3, 'threads': 3} fps 4.434 rec None  67.75 2400.0 
+04:46:20 idle done
+04:46:46 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads12', 'round': 4, 'threads': 3} fps 1.006 rec None  72.15 2400.0 
+04:47:23 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 9.0, 'block': 'threads12', 'round': 4, 'threads': 3} fps 2.455 rec None  74.35 2400.0 
+04:48:06 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 15.1, 'block': 'threads12', 'round': 4, 'threads': 3} fps 4.445 rec None  67.75 2400.0 
+04:48:46 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 9.0, 'block': 'threads12', 'round': 4, 'threads': 4} fps 1.313 rec None  80.4 2400.0 
+04:49:35 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 5, 'threads': 3} fps 2.449 rec None  77.65 2400.0 
+04:50:20 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 5, 'threads': 3} fps 4.431 rec None  68.85 2400.0 
+04:51:05 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 15.1, 'block': 'threads12', 'round': 5, 'threads': 4} fps 1.315 rec None  80.4 2400.0 
+04:51:58 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 5, 'threads': 3} fps 1.007 rec None  76.0 2400.0 
+04:53:08 idle done
+04:53:31 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads12', 'round': 6, 'threads': 3} fps 4.437 rec None  65.55 2400.0 
+04:54:08 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 6.0, 'block': 'threads12', 'round': 6, 'threads': 4} fps 1.311 rec None  79.3 2400.0 
+04:54:59 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 6, 'threads': 3} fps 1.01 rec None  74.35 2400.0 
+04:55:45 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 6, 'threads': 3} fps 2.456 rec None  76.0 2400.0 
+04:56:38 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 7, 'threads': 4} fps 1.313 rec None  80.95 2400.0 
+04:57:34 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'threads12', 'round': 7, 'threads': 3} fps 1.009 rec None  74.9 2400.0 
+04:58:27 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'threads12', 'round': 7, 'threads': 3} fps 2.449 rec None  76.55 2400.0 
+04:59:14 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 7, 'threads': 3} fps 4.43 rec None  67.75 2400.0 
+05:00:24 idle done
+05:00:51 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'threads12', 'round': 8, 'threads': 3} fps 1.013 rec None  72.15 2400.0 
+05:01:28 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 9.0, 'block': 'threads12', 'round': 8, 'threads': 3} fps 2.451 rec None  75.45 2400.0 
+05:02:12 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 8, 'threads': 3} fps 4.442 rec None  68.3 2400.0 
+05:02:52 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 9.0, 'block': 'threads12', 'round': 8, 'threads': 4} fps 1.311 rec None  79.85 2400.0 
+05:03:41 throughput yolov8s tflite cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'threads12', 'round': 9, 'threads': 3} fps 2.452 rec None  76.55 2400.0 
+05:04:26 throughput yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 18.1, 'block': 'threads12', 'round': 9, 'threads': 3} fps 4.431 rec None  68.3 2400.0 
+05:05:08 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 12.0, 'block': 'threads12', 'round': 9, 'threads': 4} fps 1.315 rec None  80.4 2400.0 
+05:06:05 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'threads12', 'round': 9, 'threads': 3} fps 1.009 rec None  76.0 2400.0 
+05:06:10 === block longrun
+05:06:10 max freq 2400000
+05:07:36 idle done
+05:37:46 indexing yolov8s_ptq int8 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'longrun'} fps 4.035 rec 38503 FLAGGED 84.8 2223.1 
+05:37:47 max freq 2400000
+05:37:47 === block repeats
+05:38:53 idle done
+05:40:17 throughput yolov5n fp32 cf {'attempt': 0, 'cool_wait_s': 33.1, 'block': 'repeats', 'round': 0} fps 3.093 rec None  79.85 2400.0 
+05:42:06 throughput yolov5s fp32 cf {'attempt': 0, 'cool_wait_s': 48.2, 'block': 'repeats', 'round': 0} fps 1.14 rec None FLAGGED 82.6 2399.2 
+05:43:42 throughput yolov5s fp32 cf {'attempt': 1, 'cool_wait_s': 42.2, 'block': 'repeats', 'round': 0} fps 1.138 rec None FLAGGED 82.6 2388.3 
+05:45:33 throughput yolov5s fp32 cf {'attempt': 2, 'cool_wait_s': 57.3, 'block': 'repeats', 'round': 0} fps 1.139 rec None  80.95 2400.0 
+05:47:21 throughput yolov8n fp32 cf {'attempt': 0, 'cool_wait_s': 48.2, 'block': 'repeats', 'round': 0} fps 2.861 rec None  78.75 2400.0 
+05:49:03 throughput yolov8s fp32 cf {'attempt': 0, 'cool_wait_s': 39.2, 'block': 'repeats', 'round': 0} fps 1.007 rec None  80.95 2400.0 
+05:50:56 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 45.2, 'block': 'repeats', 'round': 0} fps 0.54 rec None  69.4 2400.0 
+05:52:26 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 21.1, 'block': 'repeats', 'round': 0} fps 0.472 rec None  72.7 2400.0 
+05:54:15 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 24.1, 'block': 'repeats', 'round': 0} fps 0.206 rec None  77.65 2400.0 
+05:55:28 idle done
+05:56:46 throughput rtdetr_l fp32 cf {'attempt': 0, 'cool_wait_s': 0.0, 'block': 'repeats', 'round': 1} fps 0.211 rec None  77.1 2400.0 
+05:58:26 throughput yolo12s fp32 cf {'attempt': 0, 'cool_wait_s': 30.1, 'block': 'repeats', 'round': 1} fps 0.48 rec None  71.6 2400.0 
+06:00:01 throughput yolo12n fp32 cf {'attempt': 0, 'cool_wait_s': 27.1, 'block': 'repeats', 'round': 1} fps 0.608 rec None  69.4 2400.0 
+Traceback (most recent call last):
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 193, in <module>
+    def start_mon():
+    
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 184, in b_repeats
+    for m in (M if r % 2 == 0 else M[::-1]): work("throughput", m, "fp32", 30, py="pypi", block="repeats_pypi", round=r); time.sleep(8)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 106, in work
+    w = cool(); d, bad = work_once(*a, attempt=n, cool_wait_s=w, **k)
+                         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/bsc-arbeit/scripts/revision/pi_session.py", line 111, in work_once
+    try: r = subprocess.run(SSH + [cmd], capture_output=True, text=True, timeout=dur + 420); d = json.loads(r.stdout.strip().split("\n")[-1])
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.11-macos-aarch64-none/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.11-macos-aarch64-none/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.11-macos-aarch64-none/lib/python3.13/subprocess.py", line 2154, in _communicate
+    ready = selector.select(timeout)
+  File "~/.local/share/uv/python/cpython-3.13.11-macos-aarch64-none/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+06:00:34 SESSION_END 13794 power readings

@@ -1,0 +1,24 @@
+{
+ "_note": "Corrected Stage-1 accuracies (22 Dec 2026): the prototype passed images with swapped colour channels. Same weights, images (random sample, seed 42), evaluator and threshold (0.25) as accuracy_results_val.json; with the swapped channels the January value 0.413791 and its 17834 detections are reproduced exactly.",
+ "yolo_nas_s": {
+  "map_50_95": 0.45448991,
+  "map_50": 0.60856025,
+  "precision": 0.51465201,
+  "recall": 0.69621473,
+  "true_positives": 10116,
+  "false_positives": 9540,
+  "false_negatives": 4414,
+  "january": 0.41379099
+ },
+ "vitdet_b": {
+  "map_50_95": 0.45300381,
+  "map_50": 0.6371354,
+  "precision": 0.51358357,
+  "recall": 0.73640743,
+  "true_positives": 10700,
+  "false_positives": 10134,
+  "false_negatives": 3830,
+  "january": 0.42501589,
+  "note": "January: swapped channels AND no filter at conf 0.25 (detectron2 test_score_thresh 0.05, 42178 predictions). Corrected: RGB and conf 0.25 as for the other models (detectron2 0.6, PyTorch 2.7.0, CPU). Channel effect alone on 200 random images (pycocotools, threshold 0.05): 0.4723 -> 0.5045."
+ }
+}

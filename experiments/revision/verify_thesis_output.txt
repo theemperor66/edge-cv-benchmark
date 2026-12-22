@@ -1,0 +1,138 @@
+PASS LaTeX log has no errors
+PASS no undefined references/citations in log
+PASS no overfull box > 5 pt (found 3 boxes, max 1.5 pt)
+PASS BibTeX reported no errors
+PASS no '??' in extracted PDF text
+INFO main text (Ch. 1-6): 67 pages; total PDF: 97 pages
+PASS main text <= 92 pages (67)
+PASS chapter title present: Einleitung
+PASS chapter title present: Stand der Forschung
+PASS chapter title present: Technische Grundlagen
+PASS chapter title present: Konzeption und Methodik
+PASS chapter title present: Umsetzung und Evaluation
+PASS chapter title present: Fazit und Ausblick
+PASS Stage-2 arm yolov8s_fp32_onnx: point/CI in Tab. bootstrap
+PASS Stage-2 arm yolov8s_ptq_int8: point/CI in Tab. bootstrap
+PASS yolov8s_ptq_int8: marginal CI reproduces stored CI exactly
+PASS Stage-2 arm yolo26n_fp32_c001: point/CI in Tab. bootstrap
+PASS Stage-2 arm yolo26n_int8: point/CI in Tab. bootstrap
+PASS yolo26n_int8: marginal CI reproduces stored CI exactly
+PASS Stage-2 arm yolo26s_fp32_c001: point/CI in Tab. bootstrap
+PASS Stage-2 arm yolo26s_int8: point/CI in Tab. bootstrap
+PASS yolo26s_int8: marginal CI reproduces stored CI exactly
+PASS paired pair in Tab. bootstrap: YOLOv8s FP32 - INT8-PTQ (identical decode)
+PASS paired pair in Tab. bootstrap: YOLOv8s PTQ - QAT
+PASS paired pair in Tab. bootstrap: YOLOv8s FP32 - INT8-QAT (identical decode)
+PASS paired pair in Tab. bootstrap: YOLO26s-PTQ - YOLOv8s-PTQ
+PASS paired pair in Tab. bootstrap: YOLO26n FP32 - INT8-PTQ
+PASS paired pair in Tab. bootstrap: YOLO26s FP32 - INT8-PTQ
+PASS paired pair in Tab. bootstrap: YOLOv8s FP32-LiteRT - INT8-PTQ
+PASS paired pair in Tab. bootstrap: YOLO26n FP32-LiteRT - INT8-PTQ
+PASS paired pair in Tab. bootstrap: YOLO26s FP32-LiteRT - INT8-PTQ
+PASS paired pair in Tab. bootstrap: YOLO12n - YOLOv8n (Stage 1)
+PASS paired pair in Tab. bootstrap: YOLO12s - YOLOv8s (Stage 1)
+PASS literature table weights_only/CNN/mAP: 0.0005 to 0.0010
+PASS literature table dynamic/hybrid/mAP: 0.0000 to 0.0000
+PASS literature table minmax/CNN/mAP: 0.0020 to 0.0057
+PASS literature table minmax/hybrid/mAP: 0.0040 to 0.0040
+PASS literature table minmax/transformer/mAP: 0.1570 to 0.1570
+PASS literature table static/CNN/mAP: 0.0000 to 0.0740
+PASS literature table static/hybrid/mAP: 0.0080 to 0.0722
+PASS literature table static/transformer/mAP: 0.0030 to 0.1060
+PASS literature table qat/CNN/mAP: -0.0020 to 0.0111
+PASS literature table qat4/hybrid/mAP: 0.0260 to 0.0870
+PASS literature table qat/transformer/mAP: 0.0050 to 0.0410
+PASS literature table recon/CNN/mAP: 0.0001 to 0.0009
+PASS literature table recon/hybrid/top1: 0.3100 to 30.8100
+PASS literature table recon/transformer/mAP: 0.0020 to 0.4700
+PASS every source of quant_literature.csv is cited in the literature table
+PASS YOLO-NAS S: 15.9 GMACs = 31.8 GFLOPs in Tab. model complexity
+PASS Tab. own INT8 accuracy matches new_exports_map.json []
+PASS control: new FP32 conversion reproduces the known LiteRT mAP (YOLOv8s, YOLO26s)
+PASS no unfilled placeholder in the text
+PASS search scaling table matches the Pi measurements []
+PASS NFA3 limit 121959-131207 records, reached after 1.6-1.7 h
+PASS NEON control 45.5 vs 69.0 ms, identical results
+PASS maximum supply current 2.20 A in 5.2.2, below the 5 A rating
+PASS full write path: |mean change| < 1 % for throughput and energy (10 repetitions)
+PASS loss bound incl. timing error about 2 % (-2.01)
+PASS grid test: no null draw reaches the observed concentration
+PASS write path per run identified from file sizes (C / B / A)
+PASS storage table and KiB per record match measured file sizes
+PASS tau LOO F1/OOV-rejection in Tab. tau
+PASS tau CV numbers in 5.3.1
+PASS Tab. lit-compare yolov5n: standard protocol 0.344, literature 0.343
+PASS Tab. lit-compare yolov5s: standard protocol 0.427, literature 0.430
+PASS Tab. lit-compare yolov8n: standard protocol 0.370, literature 0.373
+PASS Tab. lit-compare yolov8s: standard protocol 0.443, literature 0.449
+PASS Tab. lit-compare yolo12n: standard protocol 0.403, literature 0.406
+PASS Tab. lit-compare yolo12s: standard protocol 0.473, literature 0.480
+PASS Tab. lit-compare rtdetr_l: standard protocol 0.541, literature 0.530
+PASS Tab. lit-compare detr: standard protocol 0.434, literature 0.420
+PASS Tab. lit-compare mobilenetv3_ssd: standard protocol 0.186, literature 0.213
+PASS Tab. lit-compare mobilevitv2_ssd_0.5: standard protocol 0.223, literature 0.212
+PASS nine of ten comparable models within 0.014 of the published mAP
+PASS MobileNetV3-SSD with torchvision preprocessing: 0.220
+PASS Tab. complexity YOLOv5n: 2.6 M / 7.7 G (YOLOv5u)
+PASS Tab. complexity YOLOv5s: 9.1 M / 24.0 G (YOLOv5u)
+PASS DETR CI added to appendix bootstrap table
+PASS baseline row mobilenetv3_ssd: mAP, mean latency, energy match the raw windows
+PASS appendix row mobilenetv3_ssd: median, p95, power, inferences match
+PASS baseline row yolov5n: mAP, mean latency, energy match the raw windows
+PASS appendix row yolov5n: median, p95, power, inferences match
+PASS baseline row yolov8n: mAP, mean latency, energy match the raw windows
+PASS appendix row yolov8n: median, p95, power, inferences match
+PASS baseline row yolov5s: mAP, mean latency, energy match the raw windows
+PASS appendix row yolov5s: median, p95, power, inferences match
+PASS baseline row yolov8s: mAP, mean latency, energy match the raw windows
+PASS appendix row yolov8s: median, p95, power, inferences match
+PASS baseline row yolo_nas_s: mAP, mean latency, energy match the raw windows
+PASS appendix row yolo_nas_s: median, p95, power, inferences match
+PASS baseline row yolo12n: mAP, mean latency, energy match the raw windows
+PASS appendix row yolo12n: median, p95, power, inferences match
+PASS baseline row yolo12s: mAP, mean latency, energy match the raw windows
+PASS appendix row yolo12s: median, p95, power, inferences match
+PASS baseline row detr: mAP, mean latency, energy match the raw windows
+PASS appendix row detr: median, p95, power, inferences match
+PASS baseline row rtdetr_l: mAP, mean latency, energy match the raw windows
+PASS appendix row rtdetr_l: median, p95, power, inferences match
+PASS baseline row vitdet_b: mAP, mean latency, energy match the raw windows
+PASS appendix row vitdet_b: median, p95, power, inferences match
+PASS baseline row mobilevitv2_ssd_0.5: mAP, mean latency, energy match the raw windows
+PASS appendix row mobilevitv2_ssd_0.5: median, p95, power, inferences match
+PASS baseline row mobilevitv2_ssd_1.0: mAP, mean latency, energy match the raw windows
+PASS appendix row mobilevitv2_ssd_1.0: median, p95, power, inferences match
+PASS Spearman mAP-latency 0.907, mAP-energy 0.923: recomputed, in 5 and 6 (latency also in the abstract)
+PASS six models <= 400 ms, nine of 13 < 1 s
+PASS dominated configurations: ['detr', 'vitdet_b', 'mobilevitv2_ssd_1.0']
+PASS thread-contention table matches env_comparison.json []
+PASS YOLO12n with and without thread contention in 5.2.1 and 6.1
+PASS PyTorch -> INT8 table: latency, energy, factors, detections match the raw windows []
+PASS YOLOv8s 572 -> 97 ms in abstract, 5 and 6; YOLO26s 91 ms in 5 and 6
+PASS YOLO26s vs static YOLOv8s: paired difference and interval
+PASS detections per image with the silent kernel and with the FP32 operator []
+PASS loss ranges of dynamic range and static INT8 in 5.2.2 and 6.1
+PASS every hybrid model loses more than every CNN with static INT8
+PASS loss of the deployed file of YOLOv8s with interval in 5.2.2
+PASS own fake-quant fine-tuning: loss of 0.030 disclosed in 5.2.2 and in the appendix
+PASS Orin: factors 18-41, rank correlation 0.92
+PASS indexing overhead table, noise: matches analysis.json (10 of 10 pairs without throttling)
+PASS indexing overhead noise: 0.4 % in the text
+PASS indexing overhead table, real: matches analysis.json (10 of 10 pairs without throttling)
+PASS indexing overhead real: 4.5 % in the text
+PASS endurance run: FPS, onset of throttling, write cost per record
+PASS normalised schema 1.28 ms at 1e6 in 5 and 6
+PASS CLIP latency per crop
+PASS integrated prototype: 13 windows, every record stored, no wrong class query, no throttling
+PASS integrated prototype: 4.60 FPS with search, longest query 50.2 ms
+PASS bootstrap intervals of YOLO-NAS S and ViTDet-B []
+PASS YOLO-NAS S minus YOLO12s, paired
+PASS text encoder: mean 10.29 ms, p95 11.10 ms from 1026 calls
+PASS query-latency table matches the Pi measurements []
+PASS accuracy on the Pi itself equals the off-device value for the four decisive INT8 files []
+PASS two sessions, same package: medians of nine models differ by -1.2 to +2.8 %
+PASS colour-channel correction of YOLO-NAS S and ViTDet-B stated in 5.4.3
+PASS probe set: 75 of 80 classes, 59 queries contain the class name
+PASS appendix states the agreement (rho 0.98) and the difference (up to 2.23x) of the earlier run
+
+SUMMARY: 135 passed, 0 failed

@@ -1,0 +1,27 @@
+{
+  "yolo8s_int8": {
+    "map_50_95": 0.4080576602072655,
+    "map_50": 0.5442380216214027,
+    "precision": 0.4080576602072655,
+    "recall": 0.4686350055873534,
+    "resolution": "640x640",
+    "timestamp": "2026-01-16T12:51:53.878434",
+    "runtime": "ai_edge_litert",
+    "conf_threshold": 0.25,
+    "iou_threshold": 0.6,
+    "threads": 4
+  },
+  "yolo12s_int8": {
+    "map_50_95": 0.0,
+    "map_50": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "resolution": "640x640",
+    "timestamp": "2026-01-16T12:51:53.878434",
+    "runtime": "ai_edge_litert",
+    "conf_threshold": 0.25,
+    "iou_threshold": 0.6,
+    "threads": 4,
+    "note": "Model produces invalid detections - zero mAP - more research on applying pqt on yolo12 hybrid architecture required"
+  }
+}

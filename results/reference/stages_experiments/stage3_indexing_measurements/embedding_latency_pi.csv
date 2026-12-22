@@ -1,0 +1,2 @@
+model_name,mean_latency_ms,min_latency_ms,max_latency_ms,model_load_sec,timestamp
+BAAI/bge-small-en-v1.5,10.01241228569987,9.250040999972953,11.446249999949032,17.00291344900006,2026-01-16T00:42:50.717414

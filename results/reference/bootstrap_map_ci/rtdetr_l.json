@@ -1,0 +1,17 @@
+{
+  "model": "rtdetr_l",
+  "subset_images": 2000,
+  "point_map_50_95": 0.5194,
+  "point_map_50": 0.6886,
+  "baseline_map_50_95": 0.5098736997489027,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.5068,
+  "ci_upper": 0.5378,
+  "boot_mean": 0.5234,
+  "boot_sd": 0.008,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-05-17T01:44:06.386537"
+}

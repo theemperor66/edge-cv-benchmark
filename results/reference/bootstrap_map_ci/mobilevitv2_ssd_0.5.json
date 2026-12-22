@@ -1,0 +1,17 @@
+{
+  "model": "mobilevitv2_ssd_0.5",
+  "subset_images": 2000,
+  "point_map_50_95": 0.2225,
+  "point_map_50": 0.3971,
+  "baseline_map_50_95": 0.2137382885733794,
+  "fidelity_ok": true,
+  "fidelity_tol": 0.03,
+  "fastpath_selfdiff": 0.0,
+  "ci_lower": 0.2134,
+  "ci_upper": 0.2371,
+  "boot_mean": 0.2266,
+  "boot_sd": 0.006,
+  "n_boot": 1000,
+  "seed": 42,
+  "timestamp": "2026-05-17T02:42:18.638746"
+}

@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+*.egg-info/
+build/
+dist/
+
+# Data and model weights are not redistributed (see data/README.md).
+datasets/
+data/coco/
+weights/
+*.pt
+*.onnx
+*.tflite
+*.engine
+
+# Run artifacts (the curated reference outputs under results/reference/ are tracked).
+results/*
+!results/reference/
+.DS_Store

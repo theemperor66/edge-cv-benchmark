@@ -1,0 +1,56 @@
+PHASE wait1e6 09:04:56
+rows (1000000,)
+PHASE vec 09:09:08
+100000 portable 0 10 68.97 ms 690.76
+100000 portable 0 50 75.48 ms 3453.81
+100000 neon 0 10 45.35 ms 690.76
+100000 neon 0 50 50.62 ms 3453.81
+100000 neon 1 10 45.68 ms 690.76
+100000 neon 1 50 50.77 ms 3453.81
+100000 portable 1 10 69.14 ms 690.76
+100000 portable 1 50 74.32 ms 3453.81
+100000 portable 2 10 68.94 ms 690.76
+100000 portable 2 50 74.14 ms 3453.81
+100000 neon 2 10 45.58 ms 690.76
+100000 neon 2 50 50.73 ms 3453.81
+1000000 portable 0 10 688.03 ms 138.4
+1000000 portable 0 50 729.21 ms 692.0
+1000000 neon 0 10 445.47 ms 138.4
+1000000 neon 0 50 493.75 ms 692.0
+1000000 neon 1 10 444.6 ms 138.4
+1000000 neon 1 50 493.48 ms 692.0
+1000000 portable 1 10 678.05 ms 138.4
+1000000 portable 1 50 724.8 ms 692.0
+1000000 portable 2 10 677.56 ms 138.4
+1000000 portable 2 50 725.72 ms 692.0
+1000000 neon 2 10 443.55 ms 138.4
+1000000 neon 2 50 491.39 ms 692.0
+PHASE clip_cf 09:11:09
+[meta] {'timestamp': '2026-12-22T09:11:30.921243', 'model': 'openai/clip-vit-base-patch32', 'threads': 4, 'crops': 'yolov8s detections (conf 0.35, >=40 px)', 'governor': 'performance', 'kernel': '6.18.65+rpt-rpi-2712', 'torch': '2.7.0'}
+img_embed_b1 0 335.6 ms/item (24 calls)
+img_embed_b1 1 336.3 ms/item (24 calls)
+img_embed_b1 2 335.7 ms/item (24 calls)
+img_embed_b8 0 275.2 ms/item (4 calls)
+img_embed_b8 1 275.1 ms/item (4 calls)
+img_embed_b8 2 275.9 ms/item (4 calls)
+text_embed 0 63.1 ms/item (127 calls)
+text_embed 1 63.1 ms/item (127 calls)
+text_embed 2 63.1 ms/item (127 calls)
+[summary] img_embed_b1: mean 335.9 ms/item, 95% CI [334.9; 336.8] over 3 reps
+[summary] img_embed_b8: mean 275.4 ms/item, 95% CI [274.2; 276.5] over 3 reps
+[summary] text_embed: mean 63.1 ms/item, 95% CI [63.1; 63.2] over 3 reps
+PHASE clip_cv 09:13:39
+[meta] {'timestamp': '2026-12-22T09:13:56.616290', 'model': 'openai/clip-vit-base-patch32', 'threads': 4, 'crops': 'yolov8s detections (conf 0.35, >=40 px)', 'governor': 'performance', 'kernel': '6.18.65+rpt-rpi-2712', 'torch': '2.7.0+cpu'}
+img_embed_b1 0 255.6 ms/item (32 calls)
+img_embed_b1 1 256.5 ms/item (32 calls)
+img_embed_b1 2 254.3 ms/item (32 calls)
+img_embed_b8 0 118.6 ms/item (9 calls)
+img_embed_b8 1 126.3 ms/item (8 calls)
+img_embed_b8 2 130.1 ms/item (8 calls)
+text_embed 0 98.4 ms/item (82 calls)
+text_embed 1 98.6 ms/item (82 calls)
+text_embed 2 98.5 ms/item (82 calls)
+[summary] img_embed_b1: mean 255.5 ms/item, 95% CI [252.8; 258.2] over 3 reps
+[summary] img_embed_b8: mean 125.0 ms/item, 95% CI [110.5; 139.6] over 3 reps
+[summary] text_embed: mean 98.5 ms/item, 95% CI [98.3; 98.7] over 3 reps
+FOLLOWUP_DONE 09:15:13

@@ -1,0 +1,7 @@
+# NVIDIA Jetson Orin Nano (JetPack 6.2.1, CUDA 12.6). torch/torchvision MUST be
+# the pinned jetson-ai-lab cu126 aarch64 wheels; TensorRT comes from the system.
+# torch==2.8.0  torchvision==0.23.0  (install by direct URL, --no-deps)
+numpy<2
+transformers>=4.57
+timm
+pillow>=9.1

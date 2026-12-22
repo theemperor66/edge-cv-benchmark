@@ -1,0 +1,437 @@
+{
+ "grid_test": {
+  "n_windows": 12,
+  "period_s": 0.5005,
+  "R_detection_only": 0.999,
+  "R_with_indexing": 0.407,
+  "null_q999": 0.846,
+  "null_ge_observed": 0,
+  "n_null": 5000,
+  "windows_det_only_s": [
+   61.652,
+   61.654,
+   61.646,
+   61.662,
+   61.654,
+   61.151,
+   60.652,
+   60.657,
+   60.652,
+   15.608,
+   15.601,
+   15.607
+  ],
+  "windows_with_indexing_s": [
+   61.085,
+   61.369,
+   61.278,
+   61.133,
+   60.081,
+   61.468,
+   60.165,
+   61.764,
+   60.099,
+   15.031,
+   15.194,
+   15.086
+  ]
+ },
+ "runs": [
+  {
+   "file": "indexing_20260116_234633.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "640x480",
+   "n_rep": 10,
+   "window_s": 60,
+   "write_path": "C",
+   "fps_det": 1.679,
+   "fps_idx": 1.679,
+   "records": [
+    99,
+    112
+   ],
+   "dfps_pct": 0.02,
+   "dfps_ci": [
+    -1.18,
+    1.23
+   ],
+   "denergy_pct": 0.27,
+   "denergy_ci": [
+    -1.45,
+    1.99
+   ],
+   "bias_bound_pp": 0.827,
+   "dfps_corrected_range": [
+    -0.81,
+    0.02
+   ]
+  },
+  {
+   "file": "indexing_20260116_234633.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "1280x720",
+   "n_rep": 10,
+   "window_s": 60,
+   "write_path": "C",
+   "fps_det": 0.543,
+   "fps_idx": 0.547,
+   "records": [
+    33,
+    34
+   ],
+   "dfps_pct": 0.8,
+   "dfps_ci": [
+    0.22,
+    1.37
+   ],
+   "denergy_pct": -0.07,
+   "denergy_ci": [
+    -1.45,
+    1.31
+   ],
+   "bias_bound_pp": 0.821,
+   "dfps_corrected_range": [
+    -0.02,
+    0.8
+   ]
+  },
+  {
+   "file": "indexing_20260117_113543.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "640x480",
+   "n_rep": 5,
+   "window_s": 30,
+   "write_path": "B",
+   "fps_det": 5.378,
+   "fps_idx": 5.47,
+   "records": [
+    162,
+    166
+   ],
+   "dfps_pct": 1.72,
+   "dfps_ci": [
+    0.49,
+    2.96
+   ],
+   "denergy_pct": -0.05,
+   "denergy_ci": [
+    -1.77,
+    1.68
+   ],
+   "bias_bound_pp": 1.66,
+   "dfps_corrected_range": [
+    0.06,
+    1.72
+   ]
+  },
+  {
+   "file": "indexing_20260117_113543.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "1280x720",
+   "n_rep": 2,
+   "window_s": 30,
+   "write_path": "B",
+   "fps_det": 1.679,
+   "fps_idx": 1.689,
+   "records": [
+    51,
+    51
+   ],
+   "dfps_pct": 0.62,
+   "dfps_ci": [
+    -4.43,
+    5.67
+   ],
+   "denergy_pct": 1.2,
+   "denergy_ci": [
+    -37.83,
+    40.24
+   ],
+   "bias_bound_pp": 1.656,
+   "dfps_corrected_range": [
+    -1.03,
+    0.62
+   ]
+  },
+  {
+   "file": "indexing_20260117_114954.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "640x480",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 5.271,
+   "fps_idx": 5.416,
+   "records": [
+    81,
+    83
+   ],
+   "dfps_pct": 2.78,
+   "dfps_ci": [
+    1.02,
+    4.53
+   ],
+   "denergy_pct": 0.44,
+   "denergy_ci": [
+    -4.05,
+    4.94
+   ],
+   "bias_bound_pp": 3.311,
+   "dfps_corrected_range": [
+    -0.53,
+    2.78
+   ]
+  },
+  {
+   "file": "indexing_20260117_114954.csv",
+   "model": "yolov8n",
+   "variant": "fp32",
+   "resolution": "1280x720",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 1.628,
+   "fps_idx": 1.669,
+   "records": [
+    25,
+    26
+   ],
+   "dfps_pct": 2.58,
+   "dfps_ci": [
+    0.93,
+    4.22
+   ],
+   "denergy_pct": 1.13,
+   "denergy_ci": [
+    -2.53,
+    4.79
+   ],
+   "bias_bound_pp": 3.286,
+   "dfps_corrected_range": [
+    -0.71,
+    2.58
+   ]
+  },
+  {
+   "file": "indexing_20260117_123542.csv",
+   "model": "yolov8s",
+   "variant": "fp32",
+   "resolution": "640x480",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 2.261,
+   "fps_idx": 2.297,
+   "records": [
+    34,
+    37
+   ],
+   "dfps_pct": 1.62,
+   "dfps_ci": [
+    -1.26,
+    4.51
+   ],
+   "denergy_pct": -2.63,
+   "denergy_ci": [
+    -5.56,
+    0.3
+   ],
+   "bias_bound_pp": 3.263,
+   "dfps_corrected_range": [
+    -1.64,
+    1.62
+   ]
+  },
+  {
+   "file": "indexing_20260117_123542.csv",
+   "model": "yolov8s",
+   "variant": "fp32",
+   "resolution": "1280x720",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 0.662,
+   "fps_idx": 0.671,
+   "records": [
+    11,
+    11
+   ],
+   "dfps_pct": 1.34,
+   "dfps_ci": [
+    0.89,
+    1.79
+   ],
+   "denergy_pct": -2.57,
+   "denergy_ci": [
+    -5.18,
+    0.04
+   ],
+   "bias_bound_pp": 3.051,
+   "dfps_corrected_range": [
+    -1.71,
+    1.34
+   ]
+  },
+  {
+   "file": "indexing_20260117_123542.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "640x480",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 4.268,
+   "fps_idx": 4.387,
+   "records": [
+    66,
+    67
+   ],
+   "dfps_pct": 2.79,
+   "dfps_ci": [
+    1.68,
+    3.9
+   ],
+   "denergy_pct": -2.83,
+   "denergy_ci": [
+    -5.25,
+    -0.42
+   ],
+   "bias_bound_pp": 3.313,
+   "dfps_corrected_range": [
+    -0.52,
+    2.79
+   ]
+  },
+  {
+   "file": "indexing_20260117_123542.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "1280x720",
+   "n_rep": 5,
+   "window_s": 15,
+   "write_path": "B",
+   "fps_det": 4.454,
+   "fps_idx": 4.57,
+   "records": [
+    69,
+    70
+   ],
+   "dfps_pct": 2.62,
+   "dfps_ci": [
+    0.85,
+    4.38
+   ],
+   "denergy_pct": -2.87,
+   "denergy_ci": [
+    -3.8,
+    -1.93
+   ],
+   "bias_bound_pp": 3.302,
+   "dfps_corrected_range": [
+    -0.68,
+    2.62
+   ]
+  },
+  {
+   "file": "indexing_20260118_181859.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "640x480",
+   "n_rep": 1,
+   "window_s": 60,
+   "write_path": "A",
+   "fps_det": 4.521,
+   "fps_idx": 4.576,
+   "records": [
+    275,
+    275
+   ],
+   "dfps_pct": 1.22,
+   "dfps_ci": null,
+   "denergy_pct": 3.08,
+   "denergy_ci": null,
+   "bias_bound_pp": 0.832,
+   "dfps_corrected_range": [
+    0.39,
+    1.22
+   ]
+  },
+  {
+   "file": "indexing_20260118_182414.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "640x480",
+   "n_rep": 1,
+   "window_s": 60,
+   "write_path": "A",
+   "fps_det": 4.554,
+   "fps_idx": 4.568,
+   "records": [
+    275,
+    275
+   ],
+   "dfps_pct": 0.3,
+   "dfps_ci": null,
+   "denergy_pct": 4.04,
+   "denergy_ci": null,
+   "bias_bound_pp": 0.831,
+   "dfps_corrected_range": [
+    -0.53,
+    0.3
+   ]
+  },
+  {
+   "file": "indexing_20260118_182823.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "640x480",
+   "n_rep": 1,
+   "window_s": 60,
+   "write_path": "A",
+   "fps_det": 4.503,
+   "fps_idx": 4.496,
+   "records": [
+    270,
+    270
+   ],
+   "dfps_pct": -0.15,
+   "dfps_ci": null,
+   "denergy_pct": 5.68,
+   "denergy_ci": null,
+   "bias_bound_pp": 0.833,
+   "dfps_corrected_range": [
+    -0.98,
+    -0.15
+   ]
+  },
+  {
+   "file": "indexing_20260118_183144.csv",
+   "model": "yolov8s",
+   "variant": "int8",
+   "resolution": "640x480",
+   "n_rep": 1,
+   "window_s": 60,
+   "write_path": "A",
+   "fps_det": 4.423,
+   "fps_idx": 4.404,
+   "records": [
+    265,
+    265
+   ],
+   "dfps_pct": -0.43,
+   "dfps_ci": null,
+   "denergy_pct": 2.63,
+   "denergy_ci": null,
+   "bias_bound_pp": 0.831,
+   "dfps_corrected_range": [
+    -1.26,
+    -0.43
+   ]
+  }
+ ]
+}

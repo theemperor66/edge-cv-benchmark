@@ -1,0 +1,14 @@
+{
+  "yolo12s_int8": {
+    "error": "name 'TFLITE_AVAILABLE' is not defined",
+    "timestamp": "2026-01-16T12:30:43.154897"
+  },
+  "yolo12s_full_integer_quant": {
+    "error": "name 'TFLITE_AVAILABLE' is not defined",
+    "timestamp": "2026-01-16T12:30:43.155229"
+  },
+  "yolo12s_integer_quant": {
+    "error": "name 'TFLITE_AVAILABLE' is not defined",
+    "timestamp": "2026-01-16T12:30:43.155622"
+  }
+}

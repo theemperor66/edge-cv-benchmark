@@ -1,0 +1,148 @@
+# =============================================================================
+# Experiment Configuration for Pi 5 Edge Detection Benchmarking
+# =============================================================================
+
+# Hardware setup
+hardware:
+  device: "raspberry_pi_5"
+  ram_gb: 8
+  power_meter: "JT-TC66C"
+  cooling: "active_fan"
+
+# Experiment parameters
+experiment:
+  name: "edge_detection_benchmark"
+  repetitions: 3  # Number of times to repeat each condition
+  warmup_iterations: 50
+  measurement_duration_sec: 180  # 3 minutes per energy measurement
+  baseline_measurement_sec: 180  # 3 minutes for P_base
+
+# Models to evaluate
+models:
+  yolov5n:
+    family: "yolo"
+    framework: "ultralytics"
+    weights: "yolov5n.pt"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+        
+  yolov8n:
+    family: "yolo"
+    framework: "ultralytics"
+    weights: "yolov8n.pt"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+
+  yolov8s:
+    family: "yolo"
+    framework: "ultralytics"
+    weights: "yolov8s.pt"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+
+  yolo12n:
+    family: "yolo"
+    framework: "ultralytics"
+    weights: "yolo12n.pt"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+
+  mobilenetv3_ssd:
+    family: "mobilenet"
+    framework: "torchvision"
+    weights: "mobilenet_v3_ssd"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+
+  mobilevit_s:
+    family: "mobilevit"
+    framework: "timm"
+    weights: "mobilevit_s"
+    variants:
+      - name: "fp32"
+        quantization: null
+      - name: "int8"
+        quantization: "int8"
+
+  # RT-DETR: Hybrid architecture (CNN backbone + Transformer encoder-decoder)
+  rtdetr_l:
+    family: "transformer"
+    framework: "ultralytics"
+    weights: "rtdetr-l.pt"
+    architecture: "hybrid"
+    variants:
+      - name: "fp32"
+        quantization: null
+
+  # PVT: Pure Vision Transformer backbone + RetinaNet head
+  pvt_small:
+    family: "transformer"
+    framework: "mmdetection"
+    weights: "retinanet_pvt_small_fpn_1x_coco.pth"
+    architecture: "pure_transformer"
+    variants:
+      - name: "fp32"
+        quantization: null
+
+# Input resolutions to test
+resolutions:
+  - name: "480p"
+    width: 640
+    height: 480
+  - name: "720p"
+    width: 1280
+    height: 720
+
+# Dataset configuration
+dataset:
+  name: "coco_val2017_subset"
+  root_path: "./data/coco"
+  annotation_file: "annotations/instances_val2017.json"
+  images_dir: "val2017"
+  num_eval_images: 2000
+  num_latency_images: 200
+
+# Indexing/database configuration
+indexing:
+  db_path: "./results/detections.db"
+  batch_size: 1000
+  num_synthetic_detections: 50000
+  
+# Query benchmark configuration
+queries:
+  repetitions: 50
+  types:
+    - name: "time_window"
+      description: "All detections in last 5 minutes"
+    - name: "class_filter"
+      description: "All detections of class 'person'"
+    - name: "combined"
+      description: "Class filter + time window"
+
+# Output configuration
+output:
+  results_dir: "./results"
+  logs_dir: "./logs"
+  plots_dir: "./plots"
+  timestamp_format: "%Y%m%d_%H%M%S"
+
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  power_sample_rate_hz: 2  # JT-TC66C sampling rate

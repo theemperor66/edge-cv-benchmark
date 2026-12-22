@@ -1,0 +1,31 @@
+{
+ "note": "Paired bootstrap of mAP between models, first 2000 val2017 ids, conf 0.001, B=1000, seed 42 (same resamples as eval_new_exports.py). Files measured on the Pi are identical (SHA-256) to the evaluated ones.",
+ "yolo26s_mmfp_minus_yolov8s_static": {
+  "diff": 0.0168,
+  "ci95": [
+   0.0097,
+   0.0238
+  ],
+  "r": 0.88
+ },
+ "yolo26s_dyn_minus_yolo12s_dyn": {
+  "diff": 0.0077,
+  "ci95": [
+   0.0003,
+   0.0143
+  ],
+  "r": 0.89
+ },
+ "yolo12s_mmfp_minus_yolo26s_mmfp": {
+  "diff": 0.0054,
+  "ci95": [
+   -0.0003,
+   0.0125
+  ],
+  "r": 0.9
+ },
+ "sha256_prefix": {
+  "yolo26s_mmfp": "867f7cbd736dcd",
+  "yolov8s_static": "f0f61f66b8546a"
+ }
+}

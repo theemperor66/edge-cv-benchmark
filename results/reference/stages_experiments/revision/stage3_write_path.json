@@ -1,0 +1,131 @@
+{
+ "sqlite": "3.53.4",
+ "sqlite_vec_available": true,
+ "runs": {
+  "yolov8n fp32_640x480 (16 Jan, rep 0)": {
+   "n_records": 112,
+   "logged_mb": 1.777344,
+   "replayed_mb": {
+    "A": 0.039062,
+    "B": 0.246094,
+    "C": 1.777344
+   },
+   "match": "C",
+   "abs_diff_kib": 0.0
+  },
+  "yolov8n fp32_640x480 (16 Jan, rep 4)": {
+   "n_records": 99,
+   "logged_mb": 1.753906,
+   "replayed_mb": {
+    "A": 0.039062,
+    "B": 0.222656,
+    "C": 1.753906
+   },
+   "match": "C",
+   "abs_diff_kib": 0.0
+  },
+  "yolov8n fp32_1280x720 (16 Jan)": {
+   "n_records": 33,
+   "logged_mb": 1.625,
+   "replayed_mb": {
+    "A": 0.027344,
+    "B": 0.09375,
+    "C": 1.625
+   },
+   "match": "C",
+   "abs_diff_kib": 0.0
+  },
+  "fp32_1280x720 (17 Jan)": {
+   "n_records": 11,
+   "logged_mb": 0.050781,
+   "replayed_mb": {
+    "A": 0.027344,
+    "B": 0.050781,
+    "C": 1.582031
+   },
+   "match": "B",
+   "abs_diff_kib": 0.0
+  },
+  "fp32_640x480 (17 Jan)": {
+   "n_records": 35,
+   "logged_mb": 0.097656,
+   "replayed_mb": {
+    "A": 0.027344,
+    "B": 0.097656,
+    "C": 1.628906
+   },
+   "match": "B",
+   "abs_diff_kib": 0.0
+  },
+  "int8_640x480 (17 Jan)": {
+   "n_records": 66,
+   "logged_mb": 0.15625,
+   "replayed_mb": {
+    "A": 0.035156,
+    "B": 0.15625,
+    "C": 1.6875
+   },
+   "match": "B",
+   "abs_diff_kib": 0.0
+  },
+  "int8_1280x720 (17 Jan)": {
+   "n_records": 69,
+   "logged_mb": 0.164062,
+   "replayed_mb": {
+    "A": 0.035156,
+    "B": 0.164062,
+    "C": 1.695312
+   },
+   "match": "B",
+   "abs_diff_kib": 0.0
+  },
+  "control ondemand (18 Jan)": {
+   "n_records": 270,
+   "logged_mb": 0.078125,
+   "replayed_mb": {
+    "A": 0.070312,
+    "B": 0.570312,
+    "C": 2.101562
+   },
+   "match": "A",
+   "abs_diff_kib": 8.0
+  },
+  "control performance (18 Jan)": {
+   "n_records": 265,
+   "logged_mb": 0.078125,
+   "replayed_mb": {
+    "A": 0.070312,
+    "B": 0.5625,
+    "C": 2.09375
+   },
+   "match": "A",
+   "abs_diff_kib": 8.0
+  }
+ },
+ "scaling_mib": {
+  "104": {
+   "A": 0.039,
+   "B": 0.23,
+   "C": 1.762
+  },
+  "1000": {
+   "A": 0.195,
+   "B": 2.055,
+   "C": 3.598
+  },
+  "10000": {
+   "A": 1.672,
+   "B": 20.312,
+   "C": 35.566
+  },
+  "100000": {
+   "A": 17.004,
+   "B": 203.266,
+   "C": 352.609
+  }
+ },
+ "bytes_per_record_C": 3693.8,
+ "bytes_per_record_B": 2131.6,
+ "bytes_per_record_A": 178.6,
+ "extrapolated_1e6_gib_C": 3.44
+}

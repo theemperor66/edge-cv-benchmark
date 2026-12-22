@@ -1,0 +1,16 @@
+{
+  "n_crops": 7070,
+  "n_matched": 6037,
+  "n_background": 1033,
+  "iou_thresh": 0.5,
+  "min_rel": 10,
+  "n_classes_eval": 74,
+  "mAP_macro": 0.566,
+  "mAP_weighted": 0.6027,
+  "meanP@1": 0.8514,
+  "meanP@5": 0.8108,
+  "meanP@10": 0.7473,
+  "meanR@10": 0.1891,
+  "clip": "openai/clip-vit-base-patch32",
+  "prompt": "a photo of a <class>"
+}
